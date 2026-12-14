@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 데이터 저널리스트 과정 프로젝트 쇼케이스</title>
+<meta name="claude:search" content="MBC AI 기반 데이터 저널리스트 양성 과정의 커리큘럼과 팀 프로젝트를 소개하는 쇼케이스 웹페이지. 640시간 과정 로드맵과 교과목, 그리고 프로젝트 1(RAG 선거 보도)·프로젝트 2(데이터 탐사보도)·프로젝트 3(시각화·AI 영상)의 팀별 결과물을 실제 화면, 핵심 숫자, 작동 흐름, 기술 스택, 저장소 링크로 보여줍니다. 어두운 방송국 톤의 첫 화면과 팀 카드, 이미지 갤러리로 구성된 포트폴리오형 소개 페이지입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1222);--soft:light-dark(#f3f6fb,#121b31);--ink:light-dark(#0f172a,#e8edf7);--muted:light-dark(#5b6474,#9aa6bd);--line:light-dark(#e3e8f0,#24304a);--card:light-dark(#ffffff,#111a2e);--navy:#0a1630;--blue:#2563eb;--acc:#ef3d5a;--p1:#2563eb;--p2:#0f9f8f;--p3:#d97706}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-x:clip}
+a{color:inherit}img{max-width:100%;display:block}
+.in{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+h2{font-size:clamp(28px,4.2vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1.15;margin:6px 0 12px}
+.kick{font-size:14px;font-weight:700;color:var(--acc)}
+.lead{font-size:17px;color:var(--muted);max-width:720px;margin:0}
+html{scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(900px 520px at 88% 0%,#3a0f2a 0%,transparent 62%),linear-gradient(160deg,#081022,#0f1d3d 60%,#081022);color:#fff;padding-bottom:60px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 0;font-size:14px;font-weight:700}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:13.5px}
+.top nav a:hover{background:rgba(255,255,255,.12)}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;margin-top:34px}
+.hero h1{font-size:clamp(34px,5.6vw,60px);font-weight:900;line-height:1.12;letter-spacing:-.04em;margin:10px 0 0}
+.hero h1 span{color:#ff8fa3}
+.hero .sub{font-size:18px;opacity:.86;margin:18px 0 24px;max-width:540px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}
+.col{position:relative;aspect-ratio:1.18}
+.col img{position:absolute;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.14)}
+.col .a{width:84%;right:0;top:0;transform:rotate(2deg)}
+.col .b{width:64%;left:0;bottom:4%;transform:rotate(-3deg)}
+.col .c{width:44%;right:3%;bottom:0;transform:rotate(3deg)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-38px;position:relative;z-index:2}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px rgba(15,23,42,.12);padding:20px 22px}
+.stats b{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.stats span{font-size:14px;color:var(--muted)}
+@media(max-width:860px){.hg{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero">
+  <div class="in">
+    <div class="top">
+      <div>MBC AI 기반 데이터 저널리스트 양성 과정</div>
+      <nav><a href="#course">과정 소개</a><a href="#p1">프로젝트 1</a><a href="#p2">프로젝트 2</a><a href="#p3">프로젝트 3</a></nav>
+    </div>
+    <div class="hg">
+      <div>
+        <div class="chips"><span>640시간 국비 과정</span><span>2026.09 ~ 12</span></div>
+        <h1>데이터를 찾고,<br>근거로 검증하고,<br><span>뉴스로 만듭니다.</span></h1>
+        <p class="sub">비전공자로 시작한 훈련생들이 AI와 함께 선거 개표 방송 시스템, 데이터 탐사보도 서비스, AI 뉴스 영상을 직접 만들었습니다. 팀마다 무엇을 만들었고 어떻게 작동하는지 소개합니다.</p>
+        <div class="chips"><span>RAG</span><span>데이터 분석</span><span>팩트체크</span><span>웹서비스</span><span>AI 앵커 영상</span></div>
+      </div>
+      <div class="col">
+        <img class="a" src="img/p2_trio_home.jpg" alt="BTS Data Galaxy 홈 화면">
+        <img class="b" src="img/p2_choi_map.jpg" alt="서울 교통안전 라이브 지도 화면">
+        <img class="c" src="img/p1_hope_anchor.jpg" alt="AI 앵커 뉴스 장면">
+      </div>
+    </div>
+  </div>
+</header>
+<div class="in">
+  <div class="stats">
+    <div><b>640H</b><span>이론 141H · 실기 499H</span></div>
+    <div><b>3개</b><span>실전 팀 프로젝트</span></div>
+    <div><b>12개</b><span>P1·P2 완성 결과물</span></div>
+    <div><b>3회</b><span>MBC 현장학습 · 특강</span></div>
+  </div>
+</div>
+
+<style>
+.road{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:34px}
+.road div{background:var(--soft);border-radius:16px;padding:18px 16px;border-top:5px solid var(--c,#94a3b8)}
+.road small{font-size:13px;color:var(--muted);font-weight:700}
+.road b{display:block;font-size:17px;font-weight:900;margin:4px 0 6px;line-height:1.3}
+.road p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
+@media(max-width:980px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;margin-top:44px}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.box h3{margin:0 0 16px;font-size:20px;font-weight:900}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--c)}
+.bar em{font-style:normal;font-weight:900;text-align:right}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.lg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.caps div{background:var(--soft);border-radius:14px;padding:16px}
+.caps b{display:block;font-size:16px;font-weight:900}
+.caps span{font-size:14px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tools span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:700;background:var(--card)}
+.trip{margin-top:44px;background:linear-gradient(135deg,#0a1630,#1a2c5a);color:#fff;border-radius:22px;padding:28px}
+.trip h3{margin:0;font-size:24px;font-weight:900}
+.trip>p{margin:6px 0 20px;opacity:.85}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tg div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px}
+.tg small{font-size:13px;font-weight:700;color:#ff8fa3}
+.tg b{display:block;font-size:26px;font-weight:900;letter-spacing:-.02em;margin:2px 0}
+.tg span{display:block;font-size:16px;font-weight:700}
+.tg em{font-style:normal;font-size:13.5px;opacity:.75}
+@media(max-width:700px){.tg{grid-template-columns:1fr}}
+</style>
+<section id="course">
+  <div class="in">
+    <div class="kick">과정 소개</div>
+    <h2>기사 기획부터 검증, 영상까지<br>뉴스 한 편이 완성되는 전 과정을 배웁니다</h2>
+    <p class="lead">생성형 AI, 데이터 분석, RAG, 업무 자동화, 영상 제작을 차례로 익힌 뒤, 세 번의 팀 프로젝트로 실제 서비스와 콘텐츠를 만듭니다. AI가 쓰고 검증을 돕되, 최종 판단은 사람이 한다는 원칙을 모든 결과물에 적용합니다.</p>
+    <div class="road" id="road"></div>
+    <div class="trip">
+      <h3>MBC 현장학습</h3>
+      <p>방송 현장의 기자·제작진을 직접 만나 배운 것을 프로젝트에 바로 적용합니다.</p>
+      <div class="tg">
+        <div><small>현장학습 1</small><b>11.19 (목)</b><span>MBC 특강 · 방송사 견학</span><em>프로젝트 1 시작 전날</em></div>
+        <div><small>현장학습 2</small><b>12.17 (목)</b><span>MBC 특강</span><em>프로젝트 3 진행 중</em></div>
+        <div><small>현장학습 3</small><b>12.18 (금)</b><span>MBC 특강</span><em>프로젝트 3 진행 중</em></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h3>교과목과 시간 (수업 진행 순서)</h3>
+        <div id="bars"></div>
+        <div class="lg"><span style="--c:var(--blue)">정규 교과</span><span style="--c:var(--acc)">팀 프로젝트</span><span style="--c:#94a3b8">현장실습·기타</span></div>
+      </div>
+      <div class="box">
+        <h3>수료하면 갖추는 역량</h3>
+        <div class="caps" id="caps"></div>
+        <div class="tools" id="tools"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pj{padding:80px 0;border-top:1px solid var(--line)}
+.pj.alt{background:var(--soft)}
+.ph{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+@media(max-width:900px){.ph{grid-template-columns:1fr}}
+.tag{display:inline-block;color:#fff;background:var(--pc);border-radius:8px;padding:4px 12px;font-size:14px;font-weight:900}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:700}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.flow i{font-style:normal;color:var(--pc);font-weight:900}
+.meta{font-size:14px;color:var(--muted);margin-top:10px}
+.teams{display:grid;gap:64px;margin-top:40px}
+.team.closed{grid-template-columns:1fr}
+.team.closed .gal{display:none}
+.gtog{margin-top:20px;width:100%;min-height:46px;border:1px dashed var(--pc);border-radius:12px;background:transparent;color:var(--pc);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.gtog:hover{background:var(--soft)}
+.gtog:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.team{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+@media(max-width:960px){.team{grid-template-columns:1fr}}
+.tx{padding:28px 28px 24px}
+.tn{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tn b{font-size:15px;font-weight:900;color:var(--pc)}
+.tn span{font-size:14px;color:var(--muted)}
+.team h3{font-size:clamp(22px,2.6vw,28px);font-weight:900;letter-spacing:-.03em;line-height:1.25;margin:6px 0 10px}
+.pitch{font-size:16px;margin:0 0 18px;padding-left:14px;border-left:4px solid var(--pc)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.nums div{background:var(--soft);border-radius:12px;padding:12px}
+.nums b{display:block;font-size:clamp(19px,2.2vw,24px);font-weight:900;letter-spacing:-.02em;line-height:1.15;color:var(--pc)}
+.nums span{font-size:13px;color:var(--muted);line-height:1.35;display:block;margin-top:3px}
+.team h4{font-size:14px;font-weight:900;margin:16px 0 8px;color:var(--muted)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;font-size:13.5px;font-weight:700}
+.steps span{border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+.steps i{font-style:normal;color:var(--pc);align-self:center}
+.str{margin:0;padding:0;list-style:none;font-size:15px}
+.str li{padding:5px 0 5px 26px;position:relative}
+.str li::before{content:"";position:absolute;left:4px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--pc)}
+.stack{display:flex;flex-wrap:wrap;gap:6px}
+.stack span{font-size:13px;font-weight:700;background:var(--soft);border-radius:6px;padding:3px 9px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.links a{font-size:14px;font-weight:700;text-decoration:none;border-radius:10px;padding:9px 14px;background:#2563eb;color:#fff}
+.links a:hover{background:#1d4ed8}
+#p2 .links a{background:var(--p2)}
+#p2 .links a:hover{background:#0b7d71}
+.gal{background:light-dark(#f4f1ea,#161f35);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;flex:1;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slides figure{flex:0 0 100%;margin:0;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:18px}
+.slides img{border-radius:10px;cursor:zoom-in;max-height:440px;object-fit:contain;margin:0 auto;box-shadow:0 6px 22px rgba(15,23,42,.16);border:1px solid rgba(15,23,42,.08)}
+.slides figcaption{color:var(--muted);font-weight:500;font-size:13.5px;text-align:center;margin-top:10px}
+.vid{position:relative;display:block;border-radius:10px;overflow:hidden;box-shadow:0 6px 22px rgba(15,23,42,.2);text-decoration:none}
+.vid img{border:0!important;box-shadow:none!important;border-radius:0!important;cursor:pointer;width:100%;max-height:none!important}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(5,10,20,.7))}
+.vid .play{position:absolute;left:50%;top:46%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;background:rgba(239,61,90,.92);box-shadow:0 8px 30px rgba(0,0,0,.45);z-index:1;transition:transform .15s}
+.vid .play i{position:absolute;left:31px;top:23px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+.vid:hover .play{transform:scale(1.08)}
+.vid b{position:absolute;left:16px;bottom:14px;color:#fff;font-size:16px;z-index:1}
+.vid:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.gn{display:flex;justify-content:space-between;align-items:center;padding:0 14px 14px;color:var(--muted);font-size:13px}
+.gn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.gn button:focus-visible,.links a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.art{display:flex;align-items:center;justify-content:center;padding:30px;min-height:320px;flex:1}
+.art div{color:#e8edf7;text-align:center}
+.art b{display:block;font-size:clamp(40px,6vw,64px);font-weight:900;color:var(--pc);line-height:1}
+.art p{margin:10px 0 0;font-size:15px;opacity:.85}
+</style>
+<section class="pj alt" id="p1" style="--pc:var(--p1)">
+  <div class="in">
+    <div class="ph">
+      <div>
+        <span class="tag">PROJECT 1 · 56H</span>
+        <h2>RAG 기반 선거 보도 시스템</h2>
+        <p class="lead">개표 데이터가 들어오면 화면이 바뀌고, AI가 공약 원문을 찾아 근거를 붙인 기사 초안을 쓰고, 사람이 검토해 승인한 기사만 방송합니다. 같은 과제를 팀마다 다른 선거와 다른 방식으로 풀었습니다.</p>
+      </div>
+      <div>
+        <div class="flow"><span>개표 데이터</span><i>→</i><span>실시간 화면</span><i>→</i><span>RAG 근거 검색</span><i>→</i><span>기사 초안</span><i>→</i><span>팩트체크·승인</span><i>→</i><span>AI 선거 방송</span></div>
+        <div class="meta">2026.11.20 시작 · 11.30 최종 발표</div>
+      </div>
+    </div>
+    <div class="teams" id="t1"></div>
+  </div>
+</section>
+
+<section class="pj" id="p2" style="--pc:var(--p2)">
+  <div class="in">
+    <div class="ph">
+      <div>
+        <span class="tag">PROJECT 2 · 72H</span>
+        <h2>AI 기반 데이터 탐사보도와 기사 자동화</h2>
+        <p class="lead">스스로 고른 도메인에서 질문을 세우고, 공공데이터와 원자료를 모아 분석한 뒤, 근거 ID가 붙은 기사와 웹서비스로 완성했습니다. 사회 문제부터 콘텐츠 산업, 업무 자동화까지 주제가 모두 다릅니다.</p>
+      </div>
+      <div>
+        <div class="flow"><span>취재 질문</span><i>→</i><span>데이터 수집·정제</span><i>→</i><span>분석·시각화</span><i>→</i><span>RAG·가짜뉴스 탐지</span><i>→</i><span>사람 승인</span><i>→</i><span>뉴스저널·웹서비스</span></div>
+        <div class="meta">2026.12.01 시작 · 12.11 최종 발표</div>
+      </div>
+    </div>
+    <div class="teams" id="t2"></div>
+  </div>
+</section>
+
+<style>
+.p3g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+@media(max-width:860px){.p3g{grid-template-columns:1fr}}
+.p3g div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;border-top:6px solid var(--p3)}
+.p3g b{display:block;font-size:24px;font-weight:900;letter-spacing:-.02em}
+.p3g span{font-size:14px;color:var(--muted)}
+.p3g p{margin:12px 0 0;font-size:15px}
+.sched{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:24px}
+.sched div{background:var(--soft);border-radius:14px;padding:14px 16px}
+.sched b{display:block;font-size:20px;font-weight:900;color:var(--p3)}
+.sched span{font-size:14px;color:var(--muted)}
+@media(max-width:700px){.sched{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="pj alt" id="p3" style="--pc:var(--p3)">
+  <div class="in">
+    <div class="ph">
+      <div>
+        <span class="tag">PROJECT 3 · 72H</span>
+        <h2>데이터 시각화를 활용한 뉴스 콘텐츠</h2>
+        <p class="lead">분석한 데이터를 차트와 대시보드로 보여주고, 그 차트를 담은 AI 앵커 뉴스 영상과 숏폼까지 만듭니다. 지금 세 팀이 제작 중이며, 발표가 끝나면 이 자리에 결과물을 채웁니다.</p>
+      </div>
+      <div>
+        <div class="flow"><span>데이터 스토리</span><i>→</i><span>차트·대시보드</span><i>→</i><span>데이터 기사</span><i>→</i><span>AI 앵커 영상</span><i>→</i><span>숏폼</span></div>
+      </div>
+    </div>
+    <div class="sched">
+      <div><b>12.14</b><span>프로젝트 시작</span></div>
+      <div><b>12.17 · 18</b><span>현장학습 2·3 (MBC 특강)</span></div>
+      <div><b>12.22</b><span>예비 발표 1</span></div>
+      <div><b>12.24</b><span>예비 발표 2</span></div>
+      <div><b>12.29</b><span>최종 발표</span></div>
+    </div>
+    <div class="p3g">
+      <div><span>TEAM</span><b>펜타곤</b><p>제작 중 · 12.29 공개</p></div>
+      <div><span>TEAM</span><b>최최</b><p>제작 중 · 12.29 공개</p></div>
+      <div><span>TEAM</span><b>예산</b><p>제작 중 · 12.29 공개</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#081022;color:#c7d2e6;padding:40px 0;font-size:14px}
+footer b{color:#fff}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(5,10,20,.85)}
+dialog img{max-width:96vw;max-height:88vh;border-radius:10px}
+dialog p{color:#fff;text-align:center;margin:8px 0 0;font-size:14px}
+</style>
+<footer>
+  <div class="in"><b>MBC AI 기반 데이터 저널리스트 양성 과정</b> · 2026.09.03 ~ 12.30 · 640시간<br>각 팀 결과물의 화면과 수치는 팀 발표 자료와 저장소에서 가져왔습니다.</div>
+</footer>
+<dialog id="lb"><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+const road=[
+ ['#2563eb','9.03 ~ 10.20','AI 영상 · 도메인 뉴스 세팅','AI 뉴스 영상 제작(~9.23)에 이어 도메인별 AI 기사(~10.20)'],
+ ['#7c3aed','10.21 ~ 10.27','저널리즘 윤리 · 가짜뉴스 대응','언론 윤리와 법적 책임, AI 시대 정보 검증 전략'],
+ ['#0891b2','10.28 ~ 11.17','Python 팩트체킹 · 시각화','크롤링·전처리·RAG·파인튜닝, Matplotlib·Power BI'],
+ ['#ef3d5a','11.19 ~ 11.30','현장학습 1 · 프로젝트 1','MBC 특강·견학 후 RAG 선거 보도 시스템'],
+ ['#0f9f8f','12.01 ~ 12.11','프로젝트 2','AI 데이터 탐사보도와 기사 자동화'],
+ ['#d97706','12.14 ~ 12.30','현장학습 2·3 · 프로젝트 3','12.17·18 MBC 특강, 시각화 뉴스·AI 영상, 수료']
+];
+document.getElementById('road').innerHTML=road.map(r=>`<div style="--c:${r[0]}"><small>${r[1]}</small><b>${r[2]}</b><p>${r[3]}</p></div>`).join('');
+
+const subj=[
+ ['OT',2,2],['AI 협업 뉴스 영상 제작·자동화',120,0],['도메인에 맞는 뉴스 세팅하기',120,0],
+ ['저널리즘 윤리와 법적 책임',14,0],['AI 시대 가짜뉴스 대응 전략',24,0],['Python 자동 팩트체킹 시스템',80,0],
+ ['데이터 시각화 뉴스 콘텐츠',48,0],['P1 RAG 선거 보도',56,1],['P2 데이터 탐사보도·자동화',72,1],
+ ['P3 시각화 뉴스 콘텐츠',72,1],['현장실습·보도국 탐방',24,2],['수료식',8,2]
+];
+const cc=['var(--blue)','var(--acc)','#94a3b8'];
+document.getElementById('bars').innerHTML=subj.map(s=>`<div class="bar" style="--c:${cc[s[2]]}"><span>${s[0]}</span><i style="width:${s[1]/120*100}%"></i><em>${s[1]}H</em></div>`).join('');
+
+const caps=[['AI 기사 작성','도메인별 GPTs·Claude로 초안부터 교열까지'],['근거 있는 팩트체크','RAG와 Vector DB로 원문을 찾아 문장마다 출처 연결'],['데이터 분석·시각화','Python·Power BI로 차트와 대시보드'],['AI 뉴스 영상','AI 앵커·음성·자막·숏폼 편집'],['웹서비스 구현','FastAPI·React 화면, RDB·NoSQL·Vector DB, 배포'],['협업과 문서화','GitHub·기획서·화면설계서·ERD']];
+document.getElementById('caps').innerHTML=caps.map(c=>`<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
+const tools=['Claude','ChatGPT','Gemini','Google AI Studio','Python','pandas','BeautifulSoup','Selenium','LangChain','RAG','Vector DB','ChromaDB','FAISS','Ollama','FastAPI','React','SQLite','PostgreSQL','NoSQL','Supabase','Power BI','n8n','Runway','Suno','GitHub'];
+document.getElementById('tools').innerHTML=tools.map(t=>`<span>${t}</span>`).join('');
+
+const p1=[
+ {team:'Trio',who:'김태윤 · 박찬흠 · 정세윤',title:'서울시장 모의 개표방송',
+  pitch:'보내는 서버와 보여주는 서버를 나눠, 개표 숫자와 공약 근거를 화면·기사·영상까지 하나로 연결했습니다.',
+  nums:[['31단계','개표 집계를 시점별로 전송'],['25개 구','자치구 지도 실시간 갱신'],['26건','Python 자동 검사 통과']],
+  steps:['송신 서버 8001','방송 서버 8000','브라우저 화면','기사 초안 11건','BM25 공약 검색','사람 승인 후 공개'],
+  str:['선관위 역할 서버와 방송사 서버를 분리한 실제 방송 구조','개표 구간·선두 변경·최종 집계마다 근거 ID가 붙은 기사 초안 자동 생성','공약 질문에 문서 ID와 PDF 쪽수까지 붙여 원문 발췌'],
+  stack:['Python','FastAPI','WebSocket','BM25','SQLite','HTML·JS'],
+  video:'v_trio',
+  imgs:[['p1_trio_dash','모의 개표 홈 — 개표율·자치구 지도·서울 전체 득표율·새 초안 알림'],['p1_trio_review','개표 기사 초안 검토 — 집계 근거 ID·검증 결과·승인/반려'],['p1_trio_reader','승인 기사 모아보기 — 선두 변경 기사와 집계 근거'],['p1_trio_search','주거 공약 근거 검색 — 문서 ID·PDF 쪽수까지 표시'],['p1_trio_pledge','공약 기사 검증 — 문장별 인용 근거와 검토자 승인'],['p1_trio_arch','시스템 아키텍처 — 개표 흐름과 공약·기사 흐름']],
+  links:[['개표방송 영상','https://drive.google.com/file/d/1sQtjfGC_ckFg1dssi2TBGmvalE9KjqTc/view'],['GitHub','https://github.com/BTS-Trio/2026-Mayor-of-Seoul']]},
+ {team:'Hope',who:'김형석 · 이진욱',title:'FROM DATA TO NEWS — 2026 서울시장 선거 AI 뉴스룸',
+  pitch:'공식 자료에서 시작해 개표 재구성, 근거 기반 AI 기사, 사람의 승인, AI 앵커 뉴스 영상까지 끝까지 연결했습니다.',
+  nums:[['2개','독립 웹 시스템 (개표소·뉴스룸)'],['3편','검증·승인을 거친 AI 기사'],['90.5초','AI 앵커 통합 영상']],
+  steps:['공식 선거 자료','모의 개표소','WebSocket·ACK','PostgreSQL','RAG 검색','OpenAI 기사','팩트체크 게이트','AI 앵커 영상'],
+  str:['실제 기록·과거 관측·교육용 재구성 데이터를 세 갈래로 엄격히 구분','규칙 검사와 AI 판정이 어긋난 기사는 발행 차단 → 정정 → 재검증','영상 제작 경험을 살린 오프닝·앵커·현장기자 뉴스 영상'],
+  stack:['FastAPI','React','TypeScript','PostgreSQL','OpenAI API','DaVinci Resolve'],
+  video:'v_hope',
+  imgs:[['p1_hope_dash','SYSTEM 1 개표 운영 대시보드'],['p1_hope_anchor','AI 앵커 — 교육용 AI 재현 장면'],['p1_hope_reporter','AI 현장기자 장면'],['p1_hope_arch','시스템 아키텍처 — SYSTEM 1 개표 생성 → SYSTEM 2 수신·검증·기사·승인']],
+  links:[['개표방송 영상','https://drive.google.com/file/d/12BKLdpRwK-2Qh5zxMURCggmVrDR3I-K8/view'],['System 1','https://github.com/p1-seoul-election/system1-data-provider'],['System 2','https://github.com/p1-seoul-election/system2-newsroom']]},
+ {team:'최최',who:'최미라 · 최서영',title:'서울 선거 라이브 — 개표 재생과 근거 기반 AI 뉴스룸',
+  pitch:'개표를 따라가며 기사를 쓰는 뉴스룸. 상황 파악, 지역 비교, 기사 작성과 검토를 한 사이트에서 이어갈 수 있게 만들었습니다.',
+  nums:[['15단계','개표 타임라인 재생'],['25개 구','자치구별 최종 개표 지도'],['7종','기획서부터 아키텍처까지 산출물']],
+  steps:['개표 보도 CSV','WebSocket 재생','전광판·속보 띠','공약 원문 검색','기사 초안','팩트체크','편집장 승인'],
+  str:['선관위 OpenAPI 원본 XML을 보존해 후보·공약을 ID로 연결','보도 시점 값과 시연 추정값을 화면에서 구분 표시','배포된 사이트로 누구나 바로 체험 가능'],
+  stack:['FastAPI','WebSocket','SQLite','JavaScript','Cloud Run 배포'],
+  video:'v_choi',
+  imgs:[['p1_choi_live1','개표 재생 직후 — 개표율 8%, 속보 띠와 실시간 기사'],['p1_choi_board','개표 상황판 — 개표율 97.17%, 선두 역전'],['p1_choi_timeline','개표 타임라인 — 약 45시간 보도 기록 재생'],['p1_choi_map','자치구별 개표 현황 — 지도와 25개 구 득표 비율'],['p1_choi_arch','시스템 아키텍처 — 브라우저 → FastAPI 서비스 → 데이터·SQLite']],
+  links:[['개표방송 영상','https://drive.google.com/file/d/1J1JRVmxXQXlD2_k1eQLFikmJFC6OWhG1/view'],['배포 사이트','https://election-newsroom-985281980153.us-central1.run.app/'],['GitHub','https://github.com/csycmr/team-election-newsroom']]},
+ {team:'22대총선',who:'박만규 · 최성환',title:'2024 제22대 국회의원선거 데이터 상황실',
+  pitch:'결과를 다시 보여주는 데서 멈추지 않고, 그 결과가 왜 나왔는지까지 데이터로 따라갔습니다.',
+  nums:[['254개','지역구 · 후보 693명'],['9,614건','비례대표 지역별 정당 득표'],['41개','당시 확인 기록 재생']],
+  steps:['선관위 원자료','PostgreSQL','FastAPI 검증','시간별 재생','전국 지도·의석 도넛','지역구 탐색','선거 분석'],
+  str:['전국 → 시·도 → 지역구로 내려가며 후보별 득표 확인','실제·표본·사전 투표율 등 기준이 다른 숫자를 섞지 않음','회고적 투표, 여론조사와 실제 결과의 차이까지 분석'],
+  stack:['PostgreSQL','FastAPI','SVG','GeoJSON','HTML·JS'],
+  video:'v_vote',
+  imgs:[['p1_vote_seats','전국 확정 개표 · 의석수 구성'],['p1_vote_replay','시간별 투·개표 기록 재생'],['p1_vote_arch','시스템 아키텍처 — FastAPI → 재생·지역구 탐색·시각화 → PostgreSQL']],
+  links:[['개표방송 영상','https://drive.google.com/file/d/1OaP2MzWcAkE-NCc51RXiR4YWRn1wLssW/view'],['GitHub','https://github.com/vote2024kr/election2024-newsroom']]},
+ {team:'보트뷰',who:'강신영 (단독)',title:'VR 선거보도 시스템 — 표심 다음의 질문, 인천의 공약을 읽다',
+  pitch:'기사 문장마다 수치와 공약 근거를 1:1로 연결하고, 다른 검토자의 승인을 거친 기사만 3D 가상 스튜디오와 뉴스 영상으로 내보냅니다.',
+  nums:[['14개','인천 지역구 · 후보 38명 공식 자료'],['104건','자동 시험 통과 (단위·통합·화면)'],['1920×1080','FHD 뉴스 CG 영상 제작']],
+  steps:['후보 선택','공약 근거 확인','수치 고정 초안','규칙 검증','타인 교차 승인','WAV 음성·영상','3D 스튜디오'],
+  str:['작성자 본인은 자기 기사를 승인할 수 없는 이중 검증 게이트','기사 생성 순간의 득표수·득표율을 고정해 본문 불일치 차단','Three.js로 만든 PC 가상 스튜디오'],
+  stack:['React','FastAPI','WebSocket','SQLite','Three.js'],
+  imgs:[['p1_kang_cover','발표 표지'],['p1_kang_flow','서비스 구성과 데이터 흐름'],['p1_kang_cand','가상 후보 설정'],['p1_kang_arch','시스템 아키텍처 — 데이터 송신 서버 8101 → 보도 서버 8102 → 대시보드·뉴스 제작']],
+  links:[['GitHub','https://github.com/mbc-incheon/VR-Election-News']]},
+ {team:'한빛시',who:'조남수 (단독)',title:'RAG 기반 가상 선거 개표와 AI 뉴스 보도 시스템',
+  pitch:'1인 개발로 실시간 통신부터 기사 검증, 6분 50초 AI 뉴스 영상까지 한 흐름으로 완성했습니다.',
+  nums:[['3,000표','최종 1·2위 격차 — 초반 선두가 뒤집힌 역전'],['10단계','가상 개표 실시간 전송'],['6분 50초','AI 앵커 뉴스 영상']],
+  steps:['가상 선거 데이터','FastAPI·WebSocket','개표 대시보드','RAG 정책 검색','기사 생성','3단계 검증','사람 승인','영상 편집'],
+  str:['수치 오류·근거 누락 기사는 승인 버튼부터 막힘','승인 이력과 원본 SHA-256 해시 기록','역전 시나리오가 있는 개표 연출'],
+  stack:['FastAPI','WebSocket','RAG','OpenAI LLM','CapCut','GitHub'],
+  video:'v_josu',
+  imgs:[['p1_josu_step01','초기 개표 화면 — 1단계 · 개표율 9.94%, 이몽룡 61.30% 선두'],['p1_josu_step05','중간 개표 화면 — 5단계 · 개표율 49.85%, 득표율 변화와 승인 기사'],['p1_josu_step10','최종 개표 화면 — 10단계 · 개표율 100%, 심청 37.81%로 역전 1위'],['p1_josu_rag','RAG 근거 검색 실행 결과'],['p1_josu_arch','시스템 아키텍처 — 가상 개표 → RAG 기사 → 3단계 검증 → 승인 → 뉴스 영상']],
+  links:[['개표방송 영상','https://drive.google.com/file/d/18TxlEuQr8ScuOyVmyOo-scwJqlRz1XlQ/view'],['GitHub','https://github.com/MBC-AIJ-Team/AIJ-P1']]}
+];
+
+const p2=[
+ {team:'Hope',who:'김형석(팀장) · 이진욱 · 강신영',title:'MY AI OFFICE — 협상·계약의 감정 소모, AI 에이전트가 덜어줄 수 있을까?',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'껌끄러운 협상·계약 대화는 AI 에이전트가, 결정은 사람이. 팀장의 실제 영상 제작사 업무 자료로 확인했습니다.',
+  nums:[['318건','실제 업무 문서를 읽고 구조 분석'],['293건','공개 제작 단가 자료 · 출처 13곳 연결'],['30개','주장별 근거·판정 (확인 21 · 일부 9)']],
+  steps:['취재 질문','데이터 수집·정제','분석·시각화','RAG·가짜뉴스 탐지','사람 승인','뉴스저널·웹서비스'],
+  str:['취재 질문 — AI는 문의·견적·협상을 어디까지 대신할 수 있나','데이터 수집·정제 — 실제 업무 문서 318건 · 공개 단가 자료 293건','분석·시각화 — 견적 구조 인력 73% · 장비 27%','RAG·가짜뉴스 탐지 — 근거 ID 검색 · 가짜 승인 답장 판별 98.3%','사람 승인 — 금액은 서버 계산(오차 0원) · 승인은 사람','뉴스저널·웹서비스 — 제작 단가 리포트 · MY AI OFFICE'],
+  stack:['React','TypeScript','FastAPI','Supabase','OpenAI','BGE-M3·FAISS','DistilBERT'],
+  imgs:[['p2_hope_home','서비스 첫 화면'],['p2_hope_pm','AI PM 업무 지시와 내부 보고'],['p2_hope_today','관리자 오늘의 업무']],
+  links:[['GitHub','https://github.com/MBC-AI-PROJECT/p2-hope-ai-production-manager']]},
+ {team:'Trio',who:'정세윤(팀장) · 김태윤 · 박찬흠',title:'BTS Data Galaxy — 흩어진 BTS 기록을 한곳에, 모든 답에는 근거를',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'팬들이 여러 사이트를 돌아다니며 찾던 기록을 한곳에. 차트 변화를 데이터로 추적해 기사 후보까지 찾습니다.',
+  nums:[['106개','12개 주제의 탐사 질문'],['346건','검수 자료 · 중복·누락 오류 0건'],['600·387','탐사 레이더의 별·연결']],
+  steps:['취재 질문','데이터 수집·정제','분석·시각화','RAG·가짜뉴스 탐지','사람 승인','뉴스저널·웹서비스'],
+  str:['취재 질문 — 12개 주제 · 탐사 질문 106개','데이터 수집·정제 — 수집처 26곳 · 346건 검수(오류 0건) · 하루 2회 자동 수집','분석·시각화 — 주간 차트 74건 · 활동 전후 비교 34건 · 탐사 레이더 · 타임라인 464건','RAG·가짜뉴스 탐지 — 답변마다 근거 ID·출처 · 차트·수상 30건 원문 대조','사람 승인 — 기사 후보는 ‘검토 대기’ 후 사람이 확인','뉴스저널·웹서비스 — 보도·분석 리포트 · Cloud Run 배포'],
+  stack:['React','Vite','FastAPI','GCP Cloud SQL','Cloud Run','GitHub Actions'],
+  imgs:[['p2_trio_home','BTS Data Galaxy 홈'],['p2_trio_radar','AI 탐사 레이더 — 별 600개·연결 387개'],['p2_trio_timeline','활동 타임라인 — 464건'],['p2_trio_proof','근거 검증 화면'],['p2_trio_era','ERA WINDOW 음악 감상']],
+  links:[['배포 사이트','https://bts-trio-640337869216.asia-northeast3.run.app/'],['AI 탐사 레이더','https://bts-trio-640337869216.asia-northeast3.run.app/#radar'],['GitHub','https://github.com/BTS-Trio/bts-trio']]},
+ {team:'최최',who:'최서영(팀장) · 최미라',title:'서울 교통안전 라이브 — 노인보호구역은 위험을 따라가고 있는가',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'공개 통계에 없는 보호구역 안팎의 사고 이력을 AI와 브라우저 자동화로 직접 만들고, 지도 위에서 위험지역과 보호구역을 겹쳐 사각지대를 찾았습니다.',
+  nums:[['760행','보호구역 190곳 · 4개년 사고 이력 직접 구축'],['59 / 71곳','사고다발지역이 보호구역 밖'],['16 / 18곳','3회 이상 반복 위험지역이 보호구역 밖']],
+  steps:['경계 데이터 결합','AI 공간 분석','과거 위험지역 매칭','현장 취재 후보 추출'],
+  str:['취재 질문 — 어린이보호구역 1,658곳 vs 노인보호구역 195곳. 보호구역은 위험한 곳을 따라가고 있는가','데이터 수집·정제 — 경찰청 보호구역 경계 + TAAS 공간검색 결합 · 주변 100m 경계·KML 변환·Playwright 반복 조회 자동화 · 사고번호 중복 제거, 구역 안 / 밖 100m 분리 · 정보공개 공문 원문','분석·시각화 — 좌표계 EPSG:5181 변환 · 경계 중첩·최단거리 계산 · 중심점 100m 이내 연도별 매칭 · 고령층 사고 100건당 사망 3.98명(비고령 0.73명)','현장 취재 후보 — 미아사거리역(3회·1,373m) · 홍은사거리(5회·1,159m) · 미아역교차로(5회·582m) 등 반복 선정 + 보호구역과 먼 지점','RAG·가짜뉴스 탐지 — 법령·통계 근거 챗봇(TF-IDF+E5) · 근거 없으면 답하지 않음 · AI 사실 검수','사람 승인 — 숫자는 서버 계산 · 편집장 승인·보류·반려 후 게재','비공개 사진 라이브러리 — 원본은 비공개 저장 · ‘이용 허가 확인’·‘직접 촬영’ 사진만 기사 게재 · 권리 미확인 사진은 승인 자동 차단','뉴스저널·웹서비스 — 연재 「고령 보행자, 길 위의 기록」 5편 · 기사 속 사진·차트 삽입 · AI 기사 워크스페이스 · 교통 대시보드'],
+  stack:['ChatGPT','Python','Shapely','PyProj','GeoJSON','Playwright','Flask','MySQL','Railway','비공개 Bucket'],
+  imgs:[['p2_choi_pf2','AI를 활용한 공간 분석 및 데이터 수집 자동화'],['p2_choi_pf4','사고다발지역 71곳 중 59곳은 보호구역과 겹치지 않았다'],['p2_choi_pf3','고령 보행안전의 연령별·지역별 격차'],['p2_choi_pf1','취재의 출발점 — 어린이 1,658곳 vs 노인 195곳'],['p2_choi_board','뉴스저널 「고령 보행자, 길 위의 기록」'],['p2_choi_article','심층기사 속 데이터 차트'],['p2_choi_map','서울 교통안전 라이브 대시보드']],
+  links:[['배포 사이트','https://flask-production-343483a0.up.railway.app'],['뉴스저널','https://flask-production-343483a0.up.railway.app/newsroom/board#a19'],['GitHub','https://github.com/csycmr/team_traffic_live']]},
+ {team:'입틀막',who:'박만규 (단독)',title:'심의인가 검열인가 — 30전 30패의 기록',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'2년 전 시작한 취재를 법원 판결과 데이터로 다시 검증. 독자가 직접 심의위원이 되어 판단해 보는 인터랙티브 탐사보도입니다.',
+  nums:[['93건','정치·시사 방송 법정제재 분석'],['30건','법원 취소 목록'],['10명 × 30건','위원별 최초 표결 전수 집계']],
+  steps:['취재 질문','데이터 수집·정제','분석·시각화','RAG·가짜뉴스 탐지','사람 승인','뉴스저널·웹서비스'],
+  str:['취재 질문 — 방송심의 법정제재는 어떻게 내려졌고, 법원은 어떻게 판단했는가','데이터 수집·정제 — 의결서·회의록·심의백서 · 판결문 29개 · 국회 제출자료 · 정보공개청구','분석·시각화 — 역대 총선·대선 제재 비교 · 의결서 418쪽 전수 집계로 위원별 표결 관계망 · 소송비용·예산 추적','RAG·가짜뉴스 탐지 — 의결번호·방송사·쟁점으로 93건 검색 · 판결문·보도와 교차 검증','사람 승인 — 모든 수치에 출처 · 미확인·미참여·재임 기간 외를 구분 표기','뉴스저널·웹서비스 — 심의 체험(5개 안건) · 위원 관계망 · 법정제재 목록 · 취재 분석실'],
+  stack:['데이터 수집·정제','관계망 시각화','웹 인터랙티브','GitHub Pages'],
+  imgs:[['p2_ipteul_main','웹 보도 첫 화면 — “당신이라면 어떤 결정을?”'],['p2_ipteul_network','심의위원 관계망 — 위원별 판단 비교'],['p2_ipteul_flow','위원별 제재 흐름 — 방송사 → 개별 제재 의견 → 소송 결과'],['p2_ipteul_hero','대표 이미지']],
+  links:[['배포 사이트','https://belokang90.github.io/deliberation-or-censorship/final.html'],['GitHub','https://github.com/belokang90/deliberation-or-censorship']]},
+ {team:'WHY KOREA',who:'조남수 (단독)',title:'WHY KOREA AI — 한국문화 데이터 탐사보도와 콘텐츠 자동화',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'직접 만든 한국문화 쇼츠 100편을 데이터 자산으로. 기사 속 숫자를 원자료까지 추적합니다.',
+  nums:[['114개','관측 영상 연결'],['53 : 3','한국어 vs 영어 제목판 우세'],['164 / 164','인용 위치 정확도']],
+  steps:['취재 질문','데이터 수집·정제','분석·시각화','RAG·가짜뉴스 탐지','사람 승인','뉴스저널·웹서비스'],
+  str:['취재 질문 — 같은 소재, 한국어·영어 제목판 중 어느 쪽이 앞섰을까','데이터 수집·정제 — 제작표 100편 · Studio 통계 · 공식 한류 조사 · 결측은 채우지 않음','분석·시각화 — 제목판 57쌍 비교 · 이상값(61초 영상에 798초) · Power BI용 CSV 11종','RAG·가짜뉴스 탐지 — ChromaDB·Neo4j 검색 · Qwen 사실 판정 · 팩트체크 규칙 30종','사람 승인 — 미승인 기사 게시 차단 · 최종 결정은 편집자','뉴스저널·웹서비스 — 5개 메뉴 웹서비스 · TTS 비주얼 스토리 발표 페이지'],
+  stack:['FastAPI','SQLite','ChromaDB','Neo4j','Qwen','QLoRA','Power BI'],
+  imgs:[['p2_why_story','비주얼 스토리 발표 페이지'],['p2_why_pair','한·영 제목판 57쌍 비교'],['p2_why_survey','공식 한류 조사 경험률'],['p2_why_web','웹서비스 팩트체크 화면']],
+  links:[['발표 자료','https://mbc-aij-team.github.io/AIJ-P2/why-korea-ai-presentation/'],['뉴스저널','https://drive.google.com/file/d/1O4Gu6Qbh0ApvW9FPcqtSxzKz_542czqA/view'],['GitHub','https://github.com/MBC-AIJ-Team/AIJ-P2']]},
+ {team:'한일',who:'최성환 (단독)',title:'한국과 일본, 어느 나라가 더 살기 좋은가?',
+  flowTitle:'단계별로 담은 내용',
+  pitch:'승자를 미리 정하지 않고, 공식 통계로 두 나라 국민의 삶을 10개 분야에서 비교. 인터넷 없이 열리는 뉴스룸 한 화면에 분석·기사·생활비·영상을 담았습니다.',
+  nums:[['83,361개','유효 관측값 · 원본 21개'],['460달러','2025년 1인당 GNI 격차 (2016년 약 8,400달러)'],['30종','기사 팩트체크 규칙']],
+  steps:['취재 질문','데이터 수집·정제','분석·시각화','RAG·가짜뉴스 탐지','사람 승인','뉴스저널·웹서비스'],
+  str:['취재 질문 — 한국과 일본, 어느 나라가 더 살기 좋은가 (경제·소득·물가·주거·노동·의료·노후·행복 등 10개 분야)','데이터 수집·정제 — 세계은행 WDI·OECD·KOSIS 가계동향·일본 총무성 가계조사를 통합 SQLite로 · 결측은 채우지 않고 공백으로 · 단위가 다른 지표는 합산 금지','분석·시각화 — 기술통계·시계열·상관·회귀 워크벤치 · 1인당 GNI 2016→2025 한국 +7,030 / 일본 −880달러 · 시각화 8종','생활비 시뮬레이션 — 2025년 1인 가구 공식 지출로 항목별 비중 비교 (식비: 한국 13% · 일본 26%) · 원·엔 금액 직접 비교는 금지','RAG·가짜뉴스 탐지 — 기사 문장 속 수치를 공식 통계와 대조(일치·불일치·검토 필요) · 팩트체크 30종 · AI 에이전트 근거 조회','사람 승인 — 기자가 수치·인용·단위·출처를 직접 확인해야 저장 · 미완료 검증이 있으면 승인 차단','뉴스저널·웹서비스 — 조건별 기사 초안 · 정책 검토 초안 · 60초 자막 뉴스 · Power BI용 CSV'],
+  stack:['Python','SQLite','통계 분석','SHAI·BERT 검증','AI Agent','오프라인 웹 뉴스룸'],
+  imgs:[['p2_hanil_gni','1인당 GNI 한일 비교 — 2025년 한국 37,880 · 일본 38,340달러'],['p2_hanil_gap','같은 해의 한국과 일본 GNI 격차 — 2022년 이후 크게 좁아짐'],['p2_hanil_news','통계 기반 탐사 기사 자동 초안 — 기자 확인 전'],['p2_hanil_living','1인 가구 생활비 항목별 구성비'],['p2_hanil_spend','지표별 양국 공통 연도 확인 — 결측은 채우지 않음'],['p2_hanil_web','통계 워크벤치 화면']],
+  links:[['GitHub','https://github.com/choisunghwan1004-dev/ai-datajournalism-labs/tree/main/P2_KoreaJapan_Web_V2.5']]}
+];
+
+const card=(t,k)=>`<article class="team closed">
+ <div class="tx">
+  <div class="tn"><b>TEAM ${t.team}</b><span>${t.who}</span></div>
+  <h3>${t.title}</h3>
+  <p class="pitch">${t.pitch}</p>
+  <div class="nums">${t.nums.map(n=>`<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div>
+  <h4>이렇게 작동해요</h4>
+  <div class="steps">${t.steps.map(s=>`<span>${s}</span>`).join('<i>›</i>')}</div>
+  <h4>${t.flowTitle||'우리 팀의 강점'}</h4>
+  <ul class="str">${t.str.map(s=>`<li>${s}</li>`).join('')}</ul>
+  <h4>사용 기술</h4>
+  <div class="stack">${t.stack.map(s=>`<span>${s}</span>`).join('')}</div>
+  <div class="links">${t.links.map((l,i)=>`<a class="${i?'g':''}" href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join('')}</div>
+  <button class="gtog" type="button" aria-expanded="false" data-n="${t.imgs.length+(t.video?1:0)}">▾ 실행 화면 보기 (${t.imgs.length+(t.video?1:0)}장)</button>
+ </div>
+ <div class="gal">
+  <div class="slides" id="${k}">${t.video?(()=>{const u=(t.links.find(l=>l[0]==='개표방송 영상')||[])[1];return `<figure><a class="vid" href="${u}" target="_blank" rel="noopener" aria-label="개표방송 영상 재생 (새 창)"><img src="img/${t.video}.jpg" alt="개표방송 영상 대표 장면" loading="lazy"><span class="play"><i></i></span><b>▶ 개표방송 영상 보기</b></a><figcaption>개표방송 영상 — 누르면 새 창에서 재생됩니다</figcaption></figure>`})():''}${t.imgs.map(m=>`<figure><img src="img/${m[0]}.jpg" alt="${m[1]}" loading="lazy" data-c="${m[1]}"><figcaption>${m[1]}</figcaption></figure>`).join('')}</div>
+  ${t.imgs.length+(t.video?1:0)>1?`<div class="gn"><button data-s="${k}" data-d="-1" aria-label="이전">‹</button><span>${t.imgs.length+(t.video?1:0)}장 · 옆으로 넘겨 보세요</span><button data-s="${k}" data-d="1" aria-label="다음">›</button></div>`:''}
+ </div>
+</article>`;
+const p1order=['최최','Hope','Trio','22대총선','보트뷰','한빛시'];
+document.getElementById('t1').innerHTML=p1order.map(n=>p1.find(t=>t.team===n)).filter(Boolean).map((t,i)=>card(t,'g1'+i)).join('');
+const p2order=['최최','입틀막','한일','Trio','WHY KOREA','Hope'];
+document.getElementById('t2').innerHTML=p2order.map(n=>p2.find(t=>t.team===n)).filter(Boolean).map((t,i)=>card(t,'g2'+i)).join('');
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-s]');
+ if(b){const s=document.getElementById(b.dataset.s);s.scrollBy({left:s.clientWidth*+b.dataset.d,behavior:'smooth'});return}
+ const g=e.target.closest('.gtog');
+ if(g){const a=g.closest('.team');const open=a.classList.toggle('closed')===false;g.setAttribute('aria-expanded',open);g.textContent=(open?'▴ 실행 화면 접기':'▾ 실행 화면 보기 ('+g.dataset.n+'장)');return}
+ if(e.target.closest('a.vid'))return;
+ const im=e.target.closest('.slides img');
+ const lb=document.getElementById('lb');
+ if(im){document.getElementById('lbi').src=im.src;document.getElementById('lbc').textContent=im.dataset.c;try{lb.showModal()}catch(x){}return}
+ if(e.target.closest('#lb'))lb.close();
+});
+}
+</script>
+</body>
+</html>
