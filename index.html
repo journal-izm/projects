@@ -408,7 +408,7 @@ const p2=[
   str:['취재 질문 — AI는 문의·견적·협상을 어디까지 대신할 수 있나','데이터 수집·정제 — 실제 업무 문서 318건 · 공개 단가 자료 293건','분석·시각화 — 견적 구조 인력 73% · 장비 27%','RAG·가짜뉴스 탐지 — 근거 ID 검색 · 가짜 승인 답장 판별 98.3%','사람 승인 — 금액은 서버 계산(오차 0원) · 승인은 사람','뉴스저널·웹서비스 — 제작 단가 리포트 · MY AI OFFICE'],
   stack:['React','TypeScript','FastAPI','Supabase','OpenAI','BGE-M3·FAISS','DistilBERT'],
   imgs:[['p2_hope_home','서비스 첫 화면'],['p2_hope_pm','AI PM 업무 지시와 내부 보고'],['p2_hope_today','관리자 오늘의 업무'],['p2_hope_methods','분석 방법 — 데이터가 판단의 근거가 되기까지'],['p2_hope_research','모델 비교 — 높은 정확도만으로는 충분하지 않다']],
-  links:[['GitHub','https://github.com/MBC-AI-PROJECT/p2-hope-ai-production-manager']]},
+  links:[['뉴스저널','https://docs.google.com/document/d/14l0M59-JUa6hg1rARpO3lSbRxOREJ5s7cd1lMFUwTXI/edit'],['분석 보고서','https://docs.google.com/document/d/1ISUEnJPi9xvmFrRRY5Njn_zMlAl840EjNjOeW62y7dU/edit'],['GitHub','https://github.com/MBC-AI-PROJECT/p2-hope-ai-production-manager']]},
  {team:'Trio',who:'정세윤(팀장) · 김태윤 · 박찬흠',title:'BTS Data Galaxy — 흩어진 BTS 기록을 한곳에, 모든 답에는 근거를',
   flowTitle:'단계별로 담은 내용',
   pitch:'팬들이 여러 사이트를 돌아다니며 찾던 기록을 한곳에. 차트 변화를 데이터로 추적해 기사 후보까지 찾습니다.',
@@ -417,7 +417,7 @@ const p2=[
   str:['취재 질문 — 12개 주제 · 탐사 질문 106개','데이터 수집·정제 — 수집처 26곳 · 346건 검수(오류 0건) · 하루 2회 자동 수집','분석·시각화 — 주간 차트 74건 · 활동 전후 비교 34건 · 탐사 레이더 · 타임라인 464건','RAG·가짜뉴스 탐지 — 답변마다 근거 ID·출처 · 차트·수상 30건 원문 대조','사람 승인 — 기사 후보는 ‘검토 대기’ 후 사람이 확인','뉴스저널·웹서비스 — 보도·분석 리포트 · Cloud Run 배포'],
   stack:['React','Vite','FastAPI','GCP Cloud SQL','Cloud Run','GitHub Actions'],
   imgs:[['p2_trio_home','BTS Data Galaxy 홈'],['p2_trio_reports','보도·분석 리포트 — 분석리포트와 승인 기사'],['p2_trio_article','승인 기사 — 문장마다 근거 ID·공식 원문 연결'],['p2_trio_radar','AI 탐사 레이더 — 별 600개·연결 387개'],['p2_trio_radar2','AI 탐사 레이더 — 「THE BEST」를 고르면 직접 연결된 23곡이 밝아짐'],['p2_trio_timeline','활동 타임라인 — 464건'],['p2_trio_proof','근거 검증 — 근거 2,317건을 ID로 찾고 출처 원문과 직접 대조'],['p2_trio_era','ERA WINDOW 음악 감상']],
-  links:[['뉴스저널','https://bts-trio-640337869216.asia-northeast3.run.app/#reports?tab=analysis'],['배포 사이트','https://bts-trio-640337869216.asia-northeast3.run.app/'],['AI 탐사 레이더','https://bts-trio-640337869216.asia-northeast3.run.app/#radar'],['GitHub','https://github.com/BTS-Trio/bts-trio']]},
+  links:[['뉴스저널','https://bts-trio-640337869216.asia-northeast3.run.app/approved-research'],['배포 사이트','https://bts-trio-640337869216.asia-northeast3.run.app/'],['AI 탐사 레이더','https://bts-trio-640337869216.asia-northeast3.run.app/#radar'],['GitHub','https://github.com/BTS-Trio/bts-trio']]},
  {team:'최최',who:'최서영(팀장) · 최미라',title:'서울 교통안전 라이브 — 노인보호구역은 위험을 따라가고 있는가',
   flowTitle:'단계별로 담은 내용',
   pitch:'공개 통계에 없는 보호구역 안팎의 사고 이력을 AI와 브라우저 자동화로 직접 만들고, 지도 위에서 위험지역과 보호구역을 겹쳐 사각지대를 찾았습니다.',
@@ -426,7 +426,7 @@ const p2=[
   str:['취재 질문 — 어린이보호구역 1,658곳 vs 노인보호구역 195곳. 보호구역은 위험한 곳을 따라가고 있는가','데이터 수집·정제 — 경찰청 보호구역 경계 + TAAS 공간검색 결합 · 주변 100m 경계·KML 변환·Playwright 반복 조회 자동화 · 사고번호 중복 제거, 구역 안 / 밖 100m 분리 · 정보공개 공문 원문','분석·시각화 — 좌표계 EPSG:5181 변환 · 경계 중첩·최단거리 계산 · 중심점 100m 이내 연도별 매칭 · 고령층 사고 100건당 사망 3.98명(비고령 0.73명)','현장 취재 후보 — 미아사거리역(3회·1,373m) · 홍은사거리(5회·1,159m) · 미아역교차로(5회·582m) 등 반복 선정 + 보호구역과 먼 지점','RAG·가짜뉴스 탐지 — 법령·통계 근거 챗봇(TF-IDF+E5) · 근거 없으면 답하지 않음 · 기사는 근거 기반 자동 검수 + 편집장 승인으로 검증','개발 판단 기록 — 12/8 KLUE-BERT로 「기사 제목 위험도 표시」 직접 학습(제목 수집 → GPT 1차 라벨링 → 사람 검수 → Colab 학습) → 12/9 팀 결정으로 되돌림: BERT(E5 의미 검색)는 챗봇에만 쓰고, 기사 검증은 근거 대조로 일원화','사람 승인 — 숫자는 서버 계산 · 편집장 승인·보류·반려 후 게재','비공개 사진 라이브러리 — 원본은 비공개 저장 · ‘이용 허가 확인’·‘직접 촬영’ 사진만 기사 게재 · 권리 미확인 사진은 승인 자동 차단','뉴스저널·웹서비스 — 연재 「고령 보행자, 길 위의 기록」 5편 · 기사 속 사진·차트 삽입 · AI 기사 워크스페이스 · 교통 대시보드'],
   stack:['ChatGPT','Python','Shapely','PyProj','GeoJSON','Playwright','Flask','MySQL','E5 의미 검색','KLUE-BERT(실험)','Railway','비공개 Bucket'],
   imgs:[['p2_choi_board','뉴스저널 「고령 보행자, 길 위의 기록」'],['p2_choi_live','서울 교통안전 라이브 — 실시간 교통·사고다발지역 71곳·노인보호구역 195곳 지도'],['p2_choi_d_risk','자료 1 — 고령 보행자는 얼마나 더 위험한가 (사망 격차 6.2배)'],['p2_choi_d_overlap','다발지역과 노인보호구역 경계 비교 — 71곳 중 59곳 비중첩'],['p2_choi_d_child','어린이보호구역은 어떻게 달라졌나 — 비교 선례'],['p2_choi_ws_topic','AI 기사 워크스페이스 01 — 분석 기준과 추천 기사거리'],['p2_choi_ws_draft','02 기사 작성 — 초안과 신문형 미리보기'],['p2_choi_ws_chart','자체 데이터 차트 22개를 본문에 바로 삽입'],['p2_choi_media','비공개 사진 라이브러리 — 권리 상태 확인 후 사용'],['p2_choi_pf2','AI를 활용한 공간 분석 및 데이터 수집 자동화'],['p2_choi_pf4','사고다발지역 71곳 중 59곳은 보호구역과 겹치지 않았다']],
-  links:[['뉴스저널','https://flask-production-343483a0.up.railway.app/newsroom/board#a19'],['배포 사이트','https://flask-production-343483a0.up.railway.app'],['GitHub','https://github.com/csycmr/team_traffic_live']]},
+  links:[['뉴스저널','https://flask-production-343483a0.up.railway.app/elder-road/'],['배포 사이트','https://flask-production-343483a0.up.railway.app'],['GitHub','https://github.com/csycmr/team_traffic_live']]},
  {team:'입틀막',who:'박만규 (단독)',title:'심의인가 검열인가 — 30전 30패의 기록',
   flowTitle:'단계별로 담은 내용',
   pitch:'2년 전 시작한 취재를 법원 판결과 데이터로 다시 검증. 독자가 직접 심의위원이 되어 판단해 보는 인터랙티브 탐사보도입니다.',
@@ -444,7 +444,7 @@ const p2=[
   str:['취재 질문 — 같은 소재, 한국어·영어 제목판 중 어느 쪽이 앞섰을까','데이터 수집·정제 — 제작표 100편 · Studio 통계 · 공식 한류 조사 · 결측은 채우지 않음','분석·시각화 — 제목판 57쌍 비교 · 이상값(61초 영상에 798초) · Power BI용 CSV 11종','RAG·가짜뉴스 탐지 — ChromaDB·Neo4j 검색 · Qwen 사실 판정 · 팩트체크 규칙 30종','사람 승인 — 미승인 기사 게시 차단 · 최종 결정은 편집자','뉴스저널·웹서비스 — 5개 메뉴 웹서비스 · TTS 비주얼 스토리 발표 페이지'],
   stack:['FastAPI','SQLite','ChromaDB','Neo4j','Qwen','QLoRA','Power BI'],
   imgs:[['p2_why_story','비주얼 스토리 발표 페이지'],['p2_why_pair','한·영 제목판 57쌍 비교'],['p2_why_survey','공식 한류 조사 경험률'],['p2_why_web','웹서비스 팩트체크 화면']],
-  links:[['발표 자료','https://mbc-aij-team.github.io/AIJ-P2/why-korea-ai-presentation/'],['뉴스저널','https://drive.google.com/file/d/1O4Gu6Qbh0ApvW9FPcqtSxzKz_542czqA/view'],['GitHub','https://github.com/MBC-AIJ-Team/AIJ-P2']]},
+  links:[['발표 자료','https://mbc-aij-team.github.io/AIJ-P2/why-korea-ai-presentation/'],['뉴스저널','https://drive.google.com/file/d/1sEpdLTbzz-ARZ-cIFUcBQODTdA4IWdoG/view'],['GitHub','https://github.com/MBC-AIJ-Team/AIJ-P2']]},
  {team:'한일',who:'최성환 (단독)',title:'한국과 일본, 어느 나라가 더 살기 좋은가?',
   flowTitle:'단계별로 담은 내용',
   pitch:'승자를 미리 정하지 않고, 공식 통계로 두 나라 국민의 삶을 10개 분야에서 비교. 인터넷 없이 열리는 뉴스룸 한 화면에 분석·기사·생활비·영상을 담았습니다.',
@@ -453,7 +453,7 @@ const p2=[
   str:['취재 질문 — 한국과 일본, 어느 나라가 더 살기 좋은가 (경제·소득·물가·주거·노동·의료·노후·행복 등 10개 분야)','데이터 수집·정제 — 세계은행 WDI·OECD·KOSIS 가계동향·일본 총무성 가계조사를 통합 SQLite로 · 결측은 채우지 않고 공백으로 · 단위가 다른 지표는 합산 금지','분석·시각화 — 기술통계·시계열·상관·회귀 워크벤치 · 1인당 GNI 2016→2025 한국 +7,030 / 일본 −880달러 · 시각화 8종','생활비 시뮬레이션 — 2025년 1인 가구 공식 지출로 항목별 비중 비교 (식비: 한국 13% · 일본 26%) · 원·엔 금액 직접 비교는 금지','RAG·가짜뉴스 탐지 — 기사 문장 속 수치를 공식 통계와 대조(일치·불일치·검토 필요) · 팩트체크 30종 · AI 에이전트 근거 조회','사람 승인 — 기자가 수치·인용·단위·출처를 직접 확인해야 저장 · 미완료 검증이 있으면 승인 차단','뉴스저널·웹서비스 — 조건별 기사 초안 · 정책 검토 초안 · 60초 자막 뉴스 · Power BI용 CSV'],
   stack:['Python','SQLite','통계 분석','SHAI·BERT 검증','AI Agent','오프라인 웹 뉴스룸'],
   imgs:[['p2_hanil_web','통계 워크벤치 화면'],['p2_hanil_gni','1인당 GNI 한일 비교 — 2025년 한국 37,880 · 일본 38,340달러'],['p2_hanil_gap','같은 해의 한국과 일본 GNI 격차 — 2022년 이후 크게 좁아짐'],['p2_hanil_news','통계 기반 탐사 기사 자동 초안 — 기자 확인 전'],['p2_hanil_living','1인 가구 생활비 항목별 구성비'],['p2_hanil_spend','지표별 양국 공통 연도 확인 — 결측은 채우지 않음']],
-  links:[['GitHub','https://github.com/choisunghwan1004-dev/ai-datajournalism-labs/tree/main/P2_KoreaJapan_Web_V2.5']]}
+  links:[['뉴스저널','https://drive.google.com/file/d/1lkPd72OHd_-Te4EiegVFCoPqXy1JdWIJ/view'],['GitHub','https://github.com/choisunghwan1004-dev/ai-datajournalism-labs/tree/main/P2_KoreaJapan_Web_V2.5']]}
 ];
 
 const DF='https://drive.google.com/drive/folders/';
