@@ -38,6 +38,9 @@ html{scroll-padding-top:70px}
 .hero{background:radial-gradient(900px 520px at 88% 0%,#3a0f2a 0%,transparent 62%),linear-gradient(160deg,#081022,#0f1d3d 60%,#081022);color:#fff;padding-bottom:60px;overflow:hidden}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 0;font-size:14px;font-weight:700}
 .top nav{display:flex;gap:6px;flex-wrap:wrap}
+.hero .top{position:fixed;top:0;left:0;right:0;z-index:50;padding:12px max(20px,calc((100vw - 1160px) / 2));background:rgba(8,16,34,.93);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.hero{padding-top:62px}
+@media(max-width:700px){.hero .top>div:first-child{display:none}.hero .top{justify-content:center}}
 .top nav a{text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:13.5px}
 .top nav a:hover{background:rgba(255,255,255,.12)}
 .hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;margin-top:34px}
