@@ -197,7 +197,7 @@ html{scroll-padding-top:70px}
 .links a{font-size:14px;font-weight:700;text-decoration:none;border-radius:10px;padding:9px 14px;background:#2563eb;color:#fff}
 .links a:hover{background:#1d4ed8}
 #p2 .links a{background:var(--p2)}
-#p1 .links a.fd,#p2 .links a.fd{display:inline-flex;align-items:center;justify-content:center;width:42px;padding:0;background:transparent;color:var(--pc);border:1.5px solid var(--pc)}
+#p1 .links a.fd,#p2 .links a.fd{display:inline-flex;align-items:center;justify-content:center;width:42px;min-height:38px;box-sizing:border-box;padding:0;background:transparent;color:var(--pc);border:1.5px solid var(--pc)}
 #p1 .links a.fd:hover,#p2 .links a.fd:hover{background:var(--pc);color:#fff}
 #p2 .links a:hover{background:#0b7d71}
 .gal{background:light-dark(#f4f1ea,#161f35);border-left:1px solid var(--line);display:flex;flex-direction:column}
@@ -462,6 +462,8 @@ const p2=[
 const DF='https://drive.google.com/drive/folders/';
 const FOLD={g1:{'최최':'1nTZGfw-57esiOIa7MqnEu5HgNi8Xr_Cq','Hope':'14myiy2_UWy2dvs3Ob8STGEHmr2rlG_NX','Trio':'1VavILTZreypiEyp4mMHjDNe-F7GlzThR','22대총선':'1LGFnvpbO0efslIgDI_HzDqCrz5g7vU1E','보트뷰':'1k6cgtY4d3B91Vh8Z7aQ2JTeolNDHKeiw','한빛시':'1VaMDJoSHRMAZRqPnlontgHqbjlY1osen'},
  g2:{'최최':'12_ZrxfS9xvC5wt0LB6Gg_HP6M-zdUoRG','입틀막':'1CP4AP-5qoYwajDv03PoAJcKxebIjKJKM','한일':'1Hq5gD9zF8YZ9I7PVf968kSl_-0sDzNu6','Trio':'1kptn0kgrJZZG4tpWMBYCJq0WhauO3LyH','WHY KOREA':'1Ft9HrDUj0L7ZMmxj8Zb9iR6AKB5f9o7a','Hope':'1C9xuQyhqkb43d7-AyyZMGVO9gtzwXebL'}};
+const LR=n=>/^(뉴스저널|개표방송 영상|발표 자료)/.test(n)?0:/^시연 영상/.test(n)?1:n==='배포 사이트'?2:/^(GitHub|System )/.test(n)?4:3;
+const lk=a=>a.map((l,i)=>[l,i]).sort((x,y)=>LR(x[0][0])-LR(y[0][0])||x[1]-y[1]).map(x=>x[0]);
 const fold=(t,k)=>{const id=(FOLD[k.slice(0,2)]||{})[t.team];return id?`<a class="fd" href="${DF+id}" target="_blank" rel="noopener" title="산출물 폴더 — ${t.team}" aria-label="${t.team} 산출물 폴더 열기"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>`:''};
 const card=(t,k)=>`<article class="team">
  <div class="tx">
@@ -475,7 +477,7 @@ const card=(t,k)=>`<article class="team">
   <ul class="str">${t.str.map(s=>`<li>${s}</li>`).join('')}</ul>
   <h4>사용 기술</h4>
   <div class="stack">${t.stack.map(s=>`<span>${s}</span>`).join('')}</div>
-  <div class="links">${t.links.map((l,i)=>`<a class="${i?'g':''}" href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join('')}${fold(t,k)}</div>
+  <div class="links">${lk(t.links).map((l,i)=>`<a class="${i?'g':''}" href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join('')}${fold(t,k)}</div>
  </div>
  <div class="gal">
   <div class="slides" id="${k}">${t.video?(()=>{const u=(t.links.find(l=>l[0]==='개표방송 영상')||[])[1];return `<figure><a class="vid" href="${u}" target="_blank" rel="noopener" aria-label="개표방송 영상 재생 (새 창)"><img src="img/${t.video}.jpg" alt="개표방송 영상 대표 장면" loading="lazy"><span class="play"><i></i></span><b>▶ 개표방송 영상 보기</b></a><figcaption>개표방송 영상 — 누르면 새 창에서 재생됩니다</figcaption></figure>`})():''}${t.imgs.map(m=>`<figure><img src="img/${m[0]}.jpg" alt="${m[1]}" loading="lazy" data-c="${m[1]}"><figcaption>${m[1]}</figcaption></figure>`).join('')}</div>
