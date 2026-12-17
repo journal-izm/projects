@@ -274,6 +274,13 @@ html{scroll-padding-top:70px}
 .p3g b{display:block;font-size:24px;font-weight:900;letter-spacing:-.02em}
 .p3g span{font-size:14px;color:var(--muted)}
 .p3g p{margin:12px 0 0;font-size:15px}
+.p3g div{display:flex;flex-direction:column}
+.p3g em{font-style:normal;font-size:14px;color:var(--muted);margin-top:4px}
+.p3g h3{font-size:18px;line-height:1.4;margin:16px 0 0;font-weight:800}
+.p3g p.ya{margin:10px 0 0;padding:10px 12px;background:var(--soft);border-left:3px solid var(--p3);border-radius:8px;font-size:14.5px;line-height:1.55}
+.p3g ul{margin:12px 0 0;padding-left:18px;font-size:14px;line-height:1.6}
+.p3g ul li{margin:3px 0}
+.p3g p.st{margin-top:auto;padding-top:14px;font-size:13px;font-weight:700;color:var(--p3)}
 .sched{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:24px}
 .sched div{background:var(--soft);border-radius:14px;padding:14px 16px}
 .sched b{display:block;font-size:20px;font-weight:900;color:var(--p3)}
@@ -286,7 +293,7 @@ html{scroll-padding-top:70px}
       <div>
         <span class="tag">PROJECT 3 · 72H</span>
         <h2>데이터 시각화를 활용한 뉴스 콘텐츠</h2>
-        <p class="lead">분석한 데이터를 차트와 대시보드로 보여주고, 그 차트를 담은 AI 앵커 뉴스 영상과 숏폼까지 만듭니다. 지금 세 팀이 제작 중이며, 발표가 끝나면 이 자리에 결과물을 채웁니다.</p>
+        <p class="lead">분석한 데이터를 차트와 대시보드로 보여주고, 그 차트를 담은 AI 앵커 뉴스 영상과 숏폼까지 만듭니다. 지금 여섯 팀이 12.16 기획설계 발표를 마치고 제작 중이며, 12.29 최종 발표 뒤 결과물을 채웁니다.</p>
       </div>
       <div>
         <div class="flow"><span>데이터 스토리</span><i>→</i><span>차트·대시보드</span><i>→</i><span>데이터 기사</span><i>→</i><span>AI 앵커 영상</span><i>→</i><span>숏폼</span></div>
@@ -299,9 +306,7 @@ html{scroll-padding-top:70px}
       <div><b>12.29</b><span>최종 발표</span></div>
     </div>
     <div class="p3g">
-      <div><span>TEAM</span><b>펜타곤</b><p>제작 중 · 12.29 공개</p></div>
-      <div><span>TEAM</span><b>최최</b><p>제작 중 · 12.29 공개</p></div>
-      <div><span>TEAM</span><b>예산</b><p>제작 중 · 12.29 공개</p></div>
+      <div><span>TEAM</span><b>최최조</b><em>최서영(팀장) · 최미라 · 조남수</em><h3>또 그 자리였다 (가제)</h3><p class="ya">서울 노인 보행사고는 이미 알려진 같은 자리에서 반복되는데, 노인보호구역은 그 자리를 보호하지 않는다.</p><ul><li>P2 탐사보도를 4부작(반복·횡단·제도·대안)으로 확장</li><li>3년 이상 연속 다발지역 18곳 중 16곳이 보호구역 밖</li><li>인터랙티브 웹 1차 뼈대 배포 · 현장·전문가 취재 진행 중</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div><div><span>TEAM</span><b>펜타곤</b><em>박찬흠(팀장) · 김태윤 · 김형석 · 이진욱 · 정세윤</em><h3>게임 데이터로 읽는 Steam</h3><p class="ya">쏟아지는 게임, 내 예산·한국어·평가 조건에 맞는 게임은 몇 개나 남을까?</p><ul><li>Steam·Kaggle·Hugging Face 데이터 수집</li><li>공급·가격·언어·평가·선택 5개 장, 한 사람이 한 장씩 맡아 제작</li><li>파이썬으로 미리 계산한 JSON → GitHub Pages 인터랙티브 웹</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div><div><span>TEAM</span><b>PULSE</b><em>조남수</em><h3>PULSE — 서울의 리듬</h3><p class="ya">지하철 승하차 데이터로 서울이라는 도시가 움직이는 박동을 보여준다.</p><ul><li>2025년 서울 지하철 1~8호선 승하차 약 32억 4천만 건 분석</li><li>시간대·요일·지역별로 달라지는 도시의 리듬</li><li>인터랙티브 웹 · 60초 AI 뉴스 영상 · 16쪽 뉴스저널</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div><div><span>TEAM</span><b>정부광고</b><em>박만규</em><h3>정부광고 — 공익이라는 이름의 쌈짓돈 (가제)</h3><p class="ya">정부광고비는 객관적인 매체 선정 기준에 따라 집행되는가?</p><ul><li>2019~2025년 정부광고 집행 원자료와 신문 열독률 비교</li><li>ABC 부수 활용 중단 이후 매체 선정 기준의 변화 추적</li><li>창간 기념 축하광고 등 사례를 원자료·지면으로 교차 검증 중</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div><div><span>TEAM</span><b>스토리랩</b><em>강신영</em><h3>Life Story — 우리 지역의 문화생활</h3><p class="ya">전국 17개 시·도의 인구 10만 명당 문화기반시설은 얼마나 차이 날까?</p><ul><li>문화체육관광부 전국 문화기반시설 총람 + 인구 자료 결합</li><li>지역·기간·시설 유형을 고르면 차트와 요약이 함께 바뀌는 웹</li><li>기사 속 숫자에서 계산식·원자료까지 확인</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div><div><span>TEAM</span><b>한일</b><em>최성환</em><h3>한일 경제 전망 — 공식 통계에서 기사 검증까지</h3><p class="ya">&#x27;한국 GDP가 일본을 넘었다&#x27;는 기사, 어느 지표와 몇 년 수치일까?</p><ul><li>세계은행 WDI 관측치와 IMF 전망(2026~2031)을 나눠 시각화</li><li>1인당 명목 GDP 격차: 2023년 역전 → 2024년 확대 → 2025년 축소</li><li>기사 속 수치를 그래프·원자료까지 되짚는 통계 워크벤치</li></ul><p class="st">기획·제작 중 · 12.29 최종 발표</p></div>
     </div>
   </div>
 </section>
