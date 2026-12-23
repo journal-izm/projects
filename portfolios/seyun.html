@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>정세윤 포트폴리오 · 영상 · AI · 웹</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="wrap"><b><a href="index.html" style="text-decoration:none">← 훈련생 포트폴리오</a></b>
+<nav><a href="#main">대표 작업</a><a href="#data">데이터 분석</a><a href="#team">팀 프로젝트</a><a href="#video">영상</a></nav></div></header>
+
+<div class="wrap">
+<div class="hero">
+<div class="eyebrow">정세윤 · SEYUN</div>
+<h1>경기를 찍고, AI로 분석하고, 영상을 다루는 도구까지 만듭니다</h1>
+<p class="lead">영상 편집·콘텐츠 기획에 AI·데이터·웹을 더해, 직접 겪은 불편을 서비스로 풀어 왔습니다. 직접 뛰는 풋살팀의 경기 영상을 AI가 분석하고 사람이 검수해 피드백하는 웹서비스와 자동 자막·무음 컷을 갖춘 영상 편집 프로그램이 대표 작업입니다.</p>
+<div class="chips"><span>Python</span><span>FastAPI</span><span>Supabase PostgreSQL</span><span>Vercel</span><span>PySide6</span><span>Whisper 자동 자막</span><span>Gemini·OpenAI API</span><span>Power BI</span><span>영상 편집</span></div>
+<div class="btns"><a class="btn main" href="https://github.com/YuNi-100">GitHub 프로필</a><a class="btn" href="https://github.com/YuNi-100/PORTFOLIO_SAEYOUN">영상·AI·웹 포트폴리오 소스</a></div>
+</div>
+
+<section id="main">
+<h2>대표 작업</h2>
+<p class="sub">직접 기획하고 개발한 개인 프로젝트입니다.</p>
+
+<div class="card" style="margin-bottom:20px;border:2px solid var(--acc);box-shadow:0 10px 30px rgba(91,75,219,.12)">
+<div class="pair"><div class="shot top" style="background-image:url(img/sy_match.jpg);background-size:contain;background-color:#eef2f7"></div><div class="shot top" style="background-image:url(img/sy_ai_review.jpg);border-right:0"></div></div>
+<div class="body"><div class="tag">WGH 풋살 매치 · 경기 기록 → AI 분석 → 사람 검수</div>
+<h3 style="font-size:23px">경기를 녹화하고, AI가 분석하고, 사람이 검수합니다</h3>
+<p>직접 뛰는 풋살팀의 실제 경기 영상으로 만든 AI 경기 분석 서비스입니다. 경기가 끝나면 점수·쿼터별 결과·참가 선수 기록을 남기고, 쿼터별 경기 영상을 연결합니다. 관리자가 요청하면 AI(Gemini)가 영상을 보고 총평과 시간별 코멘트를 만들고, 관리자가 검수해 게시해야 회원에게 보입니다. 코멘트의 시간을 누르면 영상이 그 장면으로 이동합니다.</p>
+<div class="nums"><div><b>쿼터별 영상</b>경기 기록과 연결</div><div><b>총평 + 시간별 코멘트</b>AI 분석</div><div><b>검수 후 게시</b>관리자 승인</div></div>
+<ul><li>코멘트마다 시간이 붙어 있어 해당 장면을 바로 다시 볼 수 있음</li><li>AI가 판단하기 어려운 장면(화면 가림, 비슷한 유니폼 색)은 "판단하기 어렵다"고 그대로 표시</li><li>영상과 분석 결과는 로그인한 회원만 볼 수 있음</li></ul>
+<div class="btns"><a class="btn main" href="https://futsal-match-theta.vercel.app/match.html?match_id=36">경기 기록 예시 보기</a><a class="btn" href="https://futsal-match-theta.vercel.app/index.html">서비스 열기</a><a class="btn" href="https://github.com/YuNi-100/futsal_match">GitHub</a></div></div></div>
+
+<div class="card feature" style="margin-bottom:20px">
+<div class="shot top" style="background-image:url(img/sy_videostudio.jpg)"></div>
+<div class="body"><div class="tag">Windows 영상 편집 프로그램 · v0.3.1</div>
+<h3>AI Video Studio</h3>
+<p>영상을 불러오면 자막을 자동으로 만들고, 말이 없는 구간을 찾아 잘라 내는 편집 프로그램입니다. 설치 파일(EXE) 하나로 내려받아 바로 쓸 수 있습니다.</p>
+<ul><li>내 PC에서 돌아가는 자동 자막(Whisper) — 인터넷 없이 자막 생성</li><li>AI 무음 컷 — 조용한 구간 후보를 보여 주고 사람이 확인 후 자르기</li><li>대사 검색·태그 — 자막 속 말로 원하는 장면 찾기</li><li>편집본 관리·컷 편집·자막 재검토·MP4 내보내기</li></ul>
+<div class="btns"><a class="btn main" href="https://github.com/YuNi-100/AI-Video-Studio">GitHub</a><a class="btn" href="https://github.com/YuNi-100/AI-Video-Studio/releases/tag/v0.3.1">설치 파일 받기</a></div></div></div>
+
+<div class="card feature" style="margin-bottom:20px">
+<div class="shot top" style="background-image:url(img/sy_futsal.jpg)"></div>
+<div class="body"><div class="tag">웹서비스 · 경기를 녹화하고 분석하기</div>
+<h3>WGH 풋살 매치 — We Go High</h3>
+<p>매주 찍는 풋살 경기 영상을 팀원과 나누기 번거로웠던 경험에서 시작했습니다. 경기·선수 기록, 일정, 영상을 한곳에 모으고, AI가 경기 영상을 분석한 피드백을 사람이 검수한 뒤 게시합니다.</p>
+<ul><li>경기 통계·최근 경기·선수 카드·다음 경기 일정</li><li>Gemini 영상 분석 → 관리자 검수 → 시간별 코멘트와 영상 위치 연결</li><li>Google 로그인, 회원 전용 영상, 관리자 권한 분리</li><li>MySQL에서 Supabase PostgreSQL로 이전, Vercel 배포</li></ul>
+<div class="btns"><a class="btn main" href="https://futsal-match-theta.vercel.app/index.html">서비스 열기</a><a class="btn" href="https://github.com/YuNi-100/futsal_match">GitHub</a></div></div></div>
+
+<div class="grid">
+<div class="card"><div class="shot" style="background-image:url(img/sy_qa.png);background-size:contain;background-color:#fff"></div>
+<div class="body"><div class="tag">AI 챗봇 · 팩트체킹</div><h3>위고하이 풋살 데이터 분석 챗봇</h3>
+<p>"친선경기를 얼마나 했어?"처럼 물으면 경기 기록을 읽어 답하고, 계산에 쓴 원본까지 보여 주는 챗봇입니다. 영상 개수와 경기 수를 헷갈리지 않도록 집계 기준을 나눴습니다.</p>
+<div class="nums"><div><b>87개</b>친선경기 영상</div><div><b>21.8%</b>경기와 연결된 영상</div></div>
+<div class="btns"><a class="btn" href="https://github.com/YuNi-100/wgh-futsal-qa">GitHub</a></div></div></div>
+<div class="card"><div class="shot" style="background-image:url(img/sy_erd.jpg);background-size:contain;background-color:#fff"></div>
+<div class="body"><div class="tag">웹 프로젝트</div><h3>풋살 매칭 사이트 — 기획서</h3>
+<p>기능정의서 32개 항목, 화면 설계, ERD, 데이터 수집, 테스트 체크리스트까지 README 한 곳에 정리했습니다.</p>
+<div class="nums"><div><b>17개</b>DB 테이블</div><div><b>32개</b>기능 정의</div></div>
+<div class="btns"><a class="btn" href="https://github.com/YuNi-100/futsal_match#section-02">기능정의서 보기</a></div></div></div>
+</div>
+</section>
+
+<section id="data">
+<h2>데이터 분석</h2>
+<p class="sub">Python·Colab 분석과 Power BI 대시보드, 기사용 차트</p>
+<div class="card">
+<div class="pair"><div class="shot" style="background-image:url(img/sy_chart.png);background-size:contain;background-color:#fff"></div><div class="shot" style="background-image:url(img/sy_powerbi.png);background-size:contain;background-color:#fff;border-right:0"></div></div>
+<div class="body"><div class="tag">Python · Colab · Power BI</div><h3>2025년 서울 아파트 실거래 분석</h3>
+<p>서울 아파트 매매 실거래를 분석해 5억 원 이하 거래가 얼마나 되는지, 어느 자치구에 몰리는지 기사용 차트와 Power BI 대시보드로 정리했습니다.</p>
+<div class="nums"><div><b>75,129건</b>전체 거래</div><div><b>10.67%</b>5억 원 이하 비중</div><div><b>노원구 1,790건</b>5억 원 이하 최다</div></div>
+<div class="btns"><a class="btn" href="https://github.com/YuNi-100/data-visualization">GitHub</a><a class="btn" href="https://colab.research.google.com/github/YuNi-100/data-visualization/blob/main/notebooks/seoul-apartments-2025.ipynb">Colab 노트북 열기</a></div></div></div>
+</section>
+
+<section id="team">
+<h2>팀 프로젝트</h2>
+<p class="sub">과정 팀 프로젝트에서 데이터 준비, 기사 근거 연결, 화면·영상 작업을 맡았습니다.</p>
+<div class="grid">
+<div class="card"><div class="shot top" style="background-image:url(img/p2_trio_home.jpg)"></div>
+<div class="body"><div class="tag">P2 · Trio(팀장)</div><h3>BTS Data Galaxy</h3><p>흩어진 BTS 기록을 한곳에 모으고, 모든 답에 근거를 붙이는 웹서비스와 인터랙티브 데이터 시각화</p>
+<div class="btns"><a class="btn" href="https://bts-trio-640337869216.asia-northeast3.run.app/">배포 사이트</a><a class="btn" href="https://github.com/BTS-Trio/bts-trio">GitHub</a></div></div></div>
+<div class="card"><div class="shot top" style="background-image:url(img/p1_trio_dash.jpg)"></div>
+<div class="body"><div class="tag">P1 · Trio</div><h3>서울시장 모의 개표방송</h3><p>개표 데이터와 공약 근거를 연결한 AI 기사 초안, 개표 데스크 화면과 AI 앵커 영상</p>
+<div class="btns"><a class="btn" href="https://github.com/BTS-Trio/2026-Mayor-of-Seoul">GitHub</a></div></div></div>
+</div>
+<div class="btns"><a class="btn" href="https://journal-izm.github.io/projects/">팀 프로젝트 쇼케이스에서 자세히 보기 →</a></div>
+</section>
+
+<section id="video">
+<h2>영상</h2>
+<p class="sub">AI 영상 생성 실습과 개인 채널</p>
+<div class="grid">
+<div class="card"><a class="vid" href="https://www.youtube.com/watch?v=kkLh9n92Csg" style="background-image:url(https://i.ytimg.com/vi/kkLh9n92Csg/hqdefault.jpg)" aria-label="영상 보기"></a>
+<div class="body"><div class="tag">AI 영상</div><h3>AI 활용 제작 1분 뉴스</h3><p>AI 도구로 만든 1분 분량 뉴스 영상</p></div></div>
+<div class="card"><div class="body" style="justify-content:center"><div class="tag">YouTube</div><h3>개인 유튜브 채널</h3><p>직접 촬영·편집한 영상을 올리는 채널</p>
+<div class="btns"><a class="btn" href="https://youtube.com/@yunimini_pet">채널 보기</a></div></div></div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap"><a href="index.html">← 훈련생 포트폴리오 목록</a> · [MBC 미디어 캠퍼스] AI 기반 데이터 저널리스트 양성 과정</div></footer>
+</body></html>
