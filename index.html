@@ -294,7 +294,7 @@ html{scroll-padding-top:70px}
       <div>
         <span class="tag">PROJECT 3 · 72H</span>
         <h2>데이터 시각화를 활용한 뉴스 콘텐츠</h2>
-        <p class="lead">분석한 데이터를 차트와 대시보드로 보여주고, 그 차트를 담은 AI 앵커 뉴스 영상과 숏폼까지 만듭니다. 여섯 팀이 인터랙티브 웹, 60초 영상 보도, 발표 자료까지 완성해 12.29 최종 발표를 마쳤습니다.</p>
+        <p class="lead">분석한 데이터를 차트와 대시보드로 보여주고, 그 차트를 담은 AI 앵커 뉴스 영상과 숏폼까지 만듭니다. 다섯 팀이 인터랙티브 웹, 60초 영상 보도, 발표 자료까지 완성해 12.29 최종 발표를 마쳤습니다.</p>
       </div>
       <div>
         <div class="flow"><span>데이터 스토리</span><i>→</i><span>차트·대시보드</span><i>→</i><span>데이터 기사</span><i>→</i><span>AI 앵커 영상</span><i>→</i><span>숏폼</span></div>
@@ -512,15 +512,6 @@ const p3=[
   video:'p3_ga_hero',
   imgs:[['p3_ga_regime','정부별 광고비 — 방송사별 월평균 증감률 (문재인 정부 기준)']],
   links:[['영상 보도',D+'1jW68y4NGSRCbgRAjCrue6aXipBuOEZep/view'],['인터랙티브 웹 · 배포','https://belokang90.github.io/government-advertising/'],['발표 자료',D+'1AXH60xjw6q58eA8jcqy0NMT8YcTp99XD/view'],['GitHub','https://github.com/belokang90/government-advertising']]},
- {team:'스토리랩',who:'강신영 (단독)',title:'Life City Pulse — 우리 지역 공공도서관, 10년 사이 얼마나 달라졌을까?',
-  flowTitle:'단계별로 담은 내용',
-  pitch:'전국 17개 시·도의 문화시설 공급량을 인구와 함께 비교. 조건을 바꾸면 차트·해석·근거 계산식이 함께 바뀝니다.',
-  nums:[['1,010 → 1,328곳','전국 공공도서관 2017 → 2026'],['1.95 → 2.60곳','인구 10만 명당 공공도서관'],['4.64 vs 1.83곳','2026년 강원 vs 인천']],
-  steps:['총람·인구 결합','지역·연도 집계','차트·해석','기사·영상·저널'],
-  str:['데이터 — 문체부 전국 문화기반시설 총람 + 행안부 주민등록 인구 · 170행 (연도 × 시·도)','시각화 — 지역 비교·연도별 추이·분포·인구와 공급 등 8가지 차트','팩트시트 — 기사 속 숫자마다 계산식(시설 수 ÷ 인구 × 10만)과 기준일','한계 표기 — 시설 수는 공급량일 뿐, 이용률·접근성은 따로 확인','기사·영상·저널 — 60초 영상 뉴스 · 뉴스저널 2쪽 PDF'],
-  stack:['MySQL','FastAPI','SQL 검산','JavaScript 차트','오프라인 데모'],
-  imgs:[['p3_lc_top','Life City Pulse 첫 화면 — 조건 선택과 핵심 수치'],['p3_lc_bar','2026년 지역별 인구 10만 명당 공공도서관'],['p3_lc_trend','연도별 추이 — 1.95곳에서 2.60곳으로'],['p3_lc_news','데이터 기사와 60초 영상 뉴스']],
-  links:[['발표 자료',D+'1dFFimqdwJ2JLJbX-vu6IiHx3KBYq7I7N/view'],['오프라인 데모',D+'1LnVHtKTknb_x0dqoMaVZS6Q2_3-BFSb7/view'],['GitHub','https://github.com/sinyoungk0711-droid/Life-City-Pulse']]},
  {team:'한일',who:'최성환 (단독)',title:'한일 경제 전망 — 2031년 한일 격차, 약 1만 8천 달러',
   flowTitle:'단계별로 담은 내용',
   pitch:'「한국이 일본을 넘었다」는 기사, 어느 지표와 몇 년 수치일까. 관측치와 전망치를 나눠 보여주고 기사 속 숫자를 원자료까지 되짚습니다.',
@@ -535,7 +526,7 @@ const p3=[
 const DF='https://drive.google.com/drive/folders/';
 const FOLD={g1:{'최최':'1nTZGfw-57esiOIa7MqnEu5HgNi8Xr_Cq','Hope':'14myiy2_UWy2dvs3Ob8STGEHmr2rlG_NX','Trio':'1VavILTZreypiEyp4mMHjDNe-F7GlzThR','22대총선':'1LGFnvpbO0efslIgDI_HzDqCrz5g7vU1E','보트뷰':'1k6cgtY4d3B91Vh8Z7aQ2JTeolNDHKeiw','한빛시':'1VaMDJoSHRMAZRqPnlontgHqbjlY1osen'},
  g2:{'최최':'12_ZrxfS9xvC5wt0LB6Gg_HP6M-zdUoRG','입틀막':'1CP4AP-5qoYwajDv03PoAJcKxebIjKJKM','한일':'1Hq5gD9zF8YZ9I7PVf968kSl_-0sDzNu6','Trio':'1kptn0kgrJZZG4tpWMBYCJq0WhauO3LyH','WHY KOREA':'1Ft9HrDUj0L7ZMmxj8Zb9iR6AKB5f9o7a','Hope':'1C9xuQyhqkb43d7-AyyZMGVO9gtzwXebL'},
- g3:{'최최조':'1BBR4lnmleCGbr8BNFsME0bjnZR5LZgsR','펜타곤':'1ZI7t6twQd4GN6r8JzPyG8GNA0-iOedyq','PULSE':'16CUPB8gvRjJrDKGv3-04GbUmFsat8IdK','정부광고':'1_yOfg7hPqXg5ZQOpoZKdDKrI-3AiVWgM','스토리랩':'1FwiKJbVMbNOLectJz4iYmE1telnPeWCl','한일':'1lZ9LtCfp7JvrCbq_W_hLDZhcnSAAeOXh'}};
+ g3:{'최최조':'1BBR4lnmleCGbr8BNFsME0bjnZR5LZgsR','펜타곤':'1ZI7t6twQd4GN6r8JzPyG8GNA0-iOedyq','PULSE':'16CUPB8gvRjJrDKGv3-04GbUmFsat8IdK','정부광고':'1_yOfg7hPqXg5ZQOpoZKdDKrI-3AiVWgM','한일':'1lZ9LtCfp7JvrCbq_W_hLDZhcnSAAeOXh'}};
 const LR=n=>/^(뉴스저널|개표방송 영상|영상 보도|인터랙티브 웹|발표 자료)/.test(n)?0:/^시연 영상/.test(n)?1:n==='배포 사이트'?2:/^(GitHub|System )/.test(n)?4:3;
 const lk=a=>a.map((l,i)=>[l,i]).sort((x,y)=>LR(x[0][0])-LR(y[0][0])||x[1]-y[1]).map(x=>x[0]);
 const fold=(t,k)=>{const id=(FOLD[k.slice(0,2)]||{})[t.team];return id?`<a class="fd" href="${DF+id}" target="_blank" rel="noopener" title="산출물 폴더 — ${t.team}" aria-label="${t.team} 산출물 폴더 열기"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>`:''};
@@ -560,7 +551,7 @@ const card=(t,k)=>`<article class="team">
 </article>`;
 const p1order=['최최','Hope','Trio','22대총선','보트뷰','한빛시'];
 document.getElementById('t1').innerHTML=p1order.map(n=>p1.find(t=>t.team===n)).filter(Boolean).map((t,i)=>card(t,'g1'+i)).join('');
-const p3order=['최최조','펜타곤','PULSE','정부광고','스토리랩','한일'];
+const p3order=['최최조','펜타곤','PULSE','정부광고','한일'];
 document.getElementById('t3').innerHTML=p3order.map(n=>p3.find(t=>t.team===n)).filter(Boolean).map((t,i)=>card(t,'g3'+i)).join('');
 const p2order=['최최','입틀막','한일','Trio','WHY KOREA','Hope'];
 document.getElementById('t2').innerHTML=p2order.map(n=>p2.find(t=>t.team===n)).filter(Boolean).map((t,i)=>card(t,'g2'+i)).join('');
