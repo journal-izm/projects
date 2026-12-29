@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김태윤 포트폴리오 · 데이터 · 영상 · 디자인</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="wrap"><b><a href="index.html" style="text-decoration:none">← 훈련생 포트폴리오</a></b>
+<nav><a href="#main">대표 작업</a><a href="#team">팀 프로젝트</a><a href="#video">영상·디자인</a></nav></div></header>
+
+<div class="wrap">
+<div class="hero">
+<div class="eyebrow">김태윤 · KIM TAEYUN</div>
+<h1>데이터를 화면으로, 이야기를 영상과 그래픽으로 만듭니다</h1>
+<p class="lead">영상콘텐츠를 전공하고 GTQ 1급·컴퓨터그래픽스운용기능사를 딴 디자이너가 과정에서 데이터와 웹을 더했습니다. 날씨·관광 공공 API로 만든 웹서비스 두 개가 대표 작업이고, 팀 프로젝트에서는 자료 수집·정리와 분석·Power BI를 맡았습니다.</p>
+<div class="chips"><span>Python</span><span>FastAPI</span><span>MySQL·SQLite</span><span>OpenWeather·TourAPI</span><span>Chart.js</span><span>Power BI</span><span>Premiere Pro</span><span>After Effects</span><span>Photoshop·Illustrator</span><span>Runway·Kling·HeyGen</span></div>
+<div class="btns"><a class="btn main" href="https://my-portfolio-ten-rho-tv03o4tw0x.vercel.app/">개인 포트폴리오 사이트</a><a class="btn" href="https://github.com/kimtae7082-blip">GitHub 프로필</a></div>
+</div>
+
+<section id="main">
+<h2>대표 작업</h2>
+<p class="sub">공공 API 데이터를 받아 누구나 보기 쉬운 화면으로 만든 개인 웹서비스입니다.</p>
+
+<div class="card" style="margin-bottom:20px;border:2px solid var(--acc);box-shadow:0 10px 30px rgba(91,75,219,.12)">
+<div class="pair"><div class="shot top" style="background-image:url(img/kt_weather.jpg)"></div><div class="shot top" style="background-image:url(img/kt_climate.jpg);border-right:0"></div></div>
+<div class="body"><div class="tag">웹 · 데이터 저널리즘 · 날씨 API</div>
+<h3 style="font-size:23px">전국 날씨 뉴스 — Korea Weather News</h3>
+<p>전국 17개 시·도의 현재 날씨와 기상 위험, 10년 기후 변화, 대기질을 한 화면에서 봅니다. 3D 일러스트 도시 위에 기온·강수확률·바람·미세먼지를 띄우고, 지역 날씨 뉴스를 함께 찾아 보여 줍니다. AI로 날씨 뉴스 초안을 만드는 기능도 넣었습니다.</p>
+<div class="nums"><div><b>17개 시·도</b>실시간 관측</div><div><b>2016~2025</b>지역별 기후변화 분석</div><div><b>4개 화면</b>날씨 종합·전국·기상 위험·기후 분석</div></div>
+<ul><li>OpenWeather 실시간 관측 + Open-Meteo 과거 자료로 연평균 기온·폭염일수 추이</li><li>시간별·요일별 날씨, 자외선·빨래·난방 같은 생활 기상 지수(자체 계산값임을 표시)</li><li>지역 날씨 뉴스는 검색 기준 시각과 원문 링크를 함께 표시</li></ul>
+<div class="btns"><a class="btn main" href="https://weather-news-fastapi.vercel.app/">서비스 열기</a><a class="btn" href="https://github.com/kimtae7082-blip/weather-news-fastapi">GitHub</a></div></div></div>
+
+<div class="card feature" style="margin-bottom:20px">
+<div class="shot top" style="background-image:url(img/kt_travel.jpg)"></div>
+<div class="body"><div class="tag">웹 · 관광 API</div>
+<h3>여행 한곳 — 함께여도, 혼자여도 좋은 여행</h3>
+<p>전국 17개 시·도를 넘겨 보며 가족·개인 여행지를 찾는 국내 여행 사이트입니다. 지역마다 3D 일러스트와 대표 명소를 보여 주고, 현재 날씨와 관광지·숙소·음식점 정보를 조회하도록 설계했습니다.</p>
+<ul><li>OpenWeather 날씨 + 한국관광공사 TourAPI 연동</li><li>지역별 대표 장소 5곳과 여행 대시보드</li><li>Python FastAPI·SQLite 서버, Vercel 배포</li></ul>
+<div class="btns"><a class="btn main" href="https://travel-food-weather.vercel.app/">서비스 열기</a><a class="btn" href="https://github.com/kimtae7082-blip/travel-food-weather">GitHub</a></div></div></div>
+</section>
+
+<section id="team">
+<h2>팀 프로젝트</h2>
+<p class="sub">세 번의 팀 프로젝트에서 자료 수집·정리, 분석과 시각화를 맡았습니다.</p>
+<div class="grid">
+<div class="card"><div class="shot top" style="background-image:url(img/kt_pt_choice.jpg)"></div>
+<div class="body"><div class="tag">P3 · 펜타곤 · 분석·Power BI</div><h3>게임은 많아졌는데, 우리의 선택권도 넓어졌을까?</h3><p>Steam 출시 후보 136,575개를 가격·한국어 지원·평가로 분석한 데이터 뉴스. 사이버펑크 도시를 걸으며 차트와 기사, 영상을 만납니다.</p>
+<div class="nums"><div><b>136,575개</b>출시 후보</div><div><b>22 / 54개</b>2만원 이하 + 한국어 메뉴</div></div>
+<div class="btns"><a class="btn" href="https://pentagon-project-03-526679508535.asia-northeast3.run.app/">사이트 열기</a><a class="btn" href="https://github.com/pentagon-mbc-p3-2026/pentagon-project-03">GitHub</a></div></div></div>
+<div class="card"><div class="shot top" style="background-image:url(img/kt_trio_radar.jpg)"></div>
+<div class="body"><div class="tag">P2 · Trio · 자료 수집·표준화</div><h3>BTS Data Galaxy</h3><p>흩어진 BTS 기록을 한곳에 모으고 모든 답에 근거를 붙인 웹서비스. 자료 수집과 표준화, 차트 근거 정리를 맡았습니다.</p>
+<div class="nums"><div><b>346건</b>검수 자료 · 오류 0건</div><div><b>26곳</b>수집처</div></div>
+<div class="btns"><a class="btn" href="https://bts-trio-640337869216.asia-northeast3.run.app/">배포 사이트</a><a class="btn" href="https://github.com/BTS-Trio/bts-trio">GitHub</a></div></div></div>
+<div class="card"><div class="shot top" style="background-image:url(img/p1_trio_dash.jpg)"></div>
+<div class="body"><div class="tag">P1 · Trio</div><h3>서울시장 모의 개표방송</h3><p>개표 데이터와 공약 근거를 연결한 AI 기사 초안, 개표 데스크 화면과 AI 앵커 영상</p>
+<div class="btns"><a class="btn" href="https://github.com/BTS-Trio/2026-Mayor-of-Seoul">GitHub</a></div></div></div>
+<div class="card"><div class="shot top" style="background-image:url(img/kt_pt_city.jpg)"></div>
+<div class="body"><div class="tag">P3 · 펜타곤</div><h3>CYBERPUNK CITY</h3><p>간판을 누르면 데이터·선택·뉴스 월드로 이동하는 P3 웹 첫 도시 화면</p></div></div>
+</div>
+<div class="btns"><a class="btn" href="https://journal-izm.github.io/projects/">팀 프로젝트 쇼케이스에서 자세히 보기 →</a></div>
+</section>
+
+<section id="video">
+<h2>영상 · 디자인</h2>
+<p class="sub">AI 영상 생성 실습과, 모션그래픽·3D·포스터 작업</p>
+<div class="grid">
+<div class="card"><a class="vid" href="https://www.youtube.com/watch?v=X66iLcSJcc8" style="background-image:url(https://i.ytimg.com/vi/X66iLcSJcc8/hqdefault.jpg)" aria-label="영상 보기"></a>
+<div class="body"><div class="tag">AI 영상 · Runway·Kling</div><h3>스포츠 레이스 AI 30초 영상</h3><p>AI 도구로 장면을 만들고 편집한 30초 영상</p></div></div>
+<div class="card"><div class="body" style="justify-content:center"><div class="tag">After Effects · Premiere Pro · Photoshop</div><h3>모션그래픽 · 3D · 포스터 작품</h3><p>브이로그 오프닝, 맥주 모션, 3D 그래픽, 옥외 광고 CG, 음식·광고 포스터, 캐릭터 디자인, 가상 제품 상세페이지까지 개인 사이트에 모아 두었습니다.</p>
+<div class="btns"><a class="btn" href="https://my-portfolio-ten-rho-tv03o4tw0x.vercel.app/works.html#video">영상 작품 보기</a><a class="btn" href="https://my-portfolio-ten-rho-tv03o4tw0x.vercel.app/works.html#design">디자인 작품 보기</a></div></div></div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap"><a href="index.html">← 훈련생 포트폴리오 목록</a> · [MBC 미디어 캠퍼스] AI 기반 데이터 저널리스트 양성 과정</div></footer>
+</body></html>

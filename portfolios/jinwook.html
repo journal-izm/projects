@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이진욱 포트폴리오 · 데이터 분석 · AI 영상</title>
+<link rel="stylesheet" href="style.css">
+<style>.bars div{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px;margin:6px 0;color:var(--sub)}.bars i{height:12px;border-radius:6px;background:#eceaff}.bars u{display:block;height:100%;border-radius:6px;background:var(--acc)}.bars b{text-align:right;color:var(--ink)}@media(max-width:560px){.bars div{grid-template-columns:minmax(0,1fr) 3.4em}.bars span{grid-column:1/-1}}
+.film{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}.film img{width:100%;border-radius:10px;display:block}.film p{font-size:13px;color:var(--sub);margin-top:4px}@media(max-width:820px){.film{grid-template-columns:repeat(2,minmax(0,1fr))}}</style></head>
+<body>
+<header class="top"><div class="wrap"><b><a href="index.html" style="text-decoration:none">← 훈련생 포트폴리오</a></b>
+<nav><a href="#main">개인 프로젝트</a><a href="#team">팀 프로젝트</a><a href="#video">AI 영상</a><a href="#more">다른 작업</a></nav></div></header>
+
+<div class="wrap">
+<div class="hero">
+<div class="eyebrow">이진욱 · JINWOOK LEE</div>
+<h1>데이터로 확인하고, 영상으로 전합니다</h1>
+<p class="lead">방송통신대 미디어영상학과(2027년 2월 졸업 예정)에서 영상을 전공하며 과정에서 데이터와 AI를 배웠습니다. 두 번의 팀 프로젝트에서 데이터와 서버를 맡았고, 세 번째 프로젝트에서는 데이터를 1분 AI 뉴스 영상으로 옮겼습니다.</p>
+<div class="chips"><span>Python</span><span>pandas·SciPy</span><span>FastAPI</span><span>PostgreSQL·Supabase</span><span>WebSocket</span><span>RAG</span><span>JavaScript</span><span>AI 영상 생성</span><span>영상 편집</span></div>
+<div class="btns"><a class="btn main" href="https://www.youtube.com/@Jinwook_Lee">YouTube</a><a class="btn" href="https://github.com/gamzpot96-cell">GitHub 프로필</a></div>
+</div>
+
+<section id="main">
+<h2>개인 프로젝트</h2>
+<p class="sub">궁금한 것을 직접 만들고, 결과를 숫자로 확인했습니다.</p>
+<div class="card" style="border:2px solid var(--acc);box-shadow:0 10px 30px rgba(91,75,219,.12)">
+<div class="pair"><div class="shot top" style="background-image:url(img/jw_p4_lobby.jpg)"></div><div class="shot top" style="background-image:url(img/jw_p4_board.jpg);border-right:0"></div></div>
+<div class="body"><div class="tag">웹 게임 · 데이터 분석</div>
+<h3 style="font-size:23px">DICE MATCH — 만들고 12,000판으로 확인한 주사위 게임</h3>
+<p>AI 대전·2인 대전·온라인 대전이 되는 주사위 게임을 기획부터 배포까지 혼자 만들고, "난이도가 의도대로 작동할까?"를 컴퓨터끼리 12,000판을 붙여 확인했습니다. 기존 주사위 게임의 규칙을 참고했고 AI 코딩 도구와 함께 만들었습니다.</p>
+<div class="nums"><div><b>12,000판</b>자동 대결 데이터</div><div><b>3가지</b>AI·2인·온라인 대전</div><div><b>188건</b>자동 테스트 통과</div></div>
+<div class="bars"><div><span>보통 AI가 쉬움 AI를 상대로</span><i><u style="width:79.1%"></u></i><b>79.1%</b></div><div><span>어려움 AI가 쉬움 AI를 상대로</span><i><u style="width:79.3%"></u></i><b>79.3%</b></div><div><span>어려움 AI가 보통 AI를 상대로</span><i><u style="width:51.5%"></u></i><b>51.5%</b></div></div>
+<ul><li>보통·어려움 AI는 쉬움 AI보다 확실히 강함 (무승부 제외, 대결마다 약 2,000판)</li><li>어려움 AI가 보통 AI보다 강하다는 근거는 찾지 못함 → 다음에 고칠 곳을 데이터로 확인</li></ul>
+<div class="btns"><a class="btn main" href="https://dice-match-taupe.vercel.app">게임 해 보기</a><a class="btn" href="https://github.com/gamzpot96-cell/dice-match/blob/main/analytics/reports/analysis_report.md">분석 보고서</a><a class="btn" href="https://github.com/gamzpot96-cell/dice-match">GitHub</a></div></div></div>
+</section>
+
+<section id="team">
+<h2>팀 프로젝트</h2>
+<p class="sub">AI가 만든 결과를 그대로 쓰지 않고, 데이터로 확인하는 과정을 맡았습니다.</p>
+<div class="card feature" style="margin-bottom:20px">
+<div class="shot top" style="background-image:url(img/jw_p1_control.jpg);background-size:contain;background-color:#0f1a2e"></div>
+<div class="body"><div class="tag">P1 · Hope (2인) · 데이터·서버</div><h3>서울시장 선거 AI 뉴스룸</h3>
+<p>개표 데이터가 들어오면 AI가 근거를 붙여 기사를 쓰고, 검사와 사람의 승인을 통과한 기사만 뉴스가 됩니다. 선거 데이터 정제, 개표·뉴스룸 서버, 데이터베이스, 기사 검증을 맡았습니다.</p>
+<div class="nums"><div><b>2개</b>서로 연결한 시스템</div><div><b>281건</b>자동 테스트 통과</div><div><b>60회</b>180초 동안 개표 갱신</div></div>
+<div class="btns"><a class="btn main" href="https://drive.google.com/file/d/12BKLdpRwK-2Qh5zxMURCggmVrDR3I-K8/view">뉴스 영상</a><a class="btn" href="https://drive.google.com/file/d/1AqimrV1kJa8-JL037n7m6UQxaCfFZ3-f/view">시연 영상</a><a class="btn" href="https://github.com/p1-seoul-election/system2-newsroom">GitHub</a></div></div></div>
+<div class="card feature" style="margin-bottom:20px">
+<div class="shot top" style="background-image:url(img/jw_p2_pm.jpg)"></div>
+<div class="body"><div class="tag">P2 · Hope (3인) · 데이터·서버·통합</div><h3>MY AI OFFICE — 영상 제작사의 업무를 돕는 AI</h3>
+<p>문의·견적·승인 업무를 한곳에 모았습니다. AI는 제안하고, 계산은 서버가, 결정은 사람이 합니다. 데이터 정리, 데이터베이스 설계, 서버, 화면과 AI 연결을 맡았습니다.</p>
+<div class="nums"><div><b>0원</b>서버 견적 계산 오차</div><div><b>293건</b>장비·시설·직무 참고 자료</div><div><b>255건</b>서버 자동 테스트 통과</div></div>
+<div class="btns"><a class="btn main" href="https://drive.google.com/file/d/14bxAIdJ4t8vDuWhLBT7BPTrtrUFWs90i/view">시연 영상</a><a class="btn" href="https://drive.google.com/file/d/1Mj-d4U-tMeSyuUGtF1No9xMGuaLc6H47/view">뉴스저널</a><a class="btn" href="https://github.com/MBC-AI-PROJECT/p2-hope-ai-production-manager">GitHub</a></div></div></div>
+<div class="card feature">
+<div class="shot top" style="background-image:url(img/kt_pt_news_cinema.jpg)"></div>
+<div class="body"><div class="tag">P3 · 펜타곤 (5인) · AI 뉴스 영상</div><h3>게임은 많아졌는데, 우리의 선택권도 넓어졌을까?</h3>
+<p>Steam 게임 데이터를 가격·한국어 지원·평가로 살펴본 데이터 뉴스입니다. 앞선 두 프로젝트에서는 데이터와 서버를, 이번에는 팀이 정리한 데이터와 차트로 1분 AI 뉴스 영상을 정세윤과 함께 만들었습니다.</p>
+<div class="nums"><div><b>1분</b>AI 뉴스 영상 (공동 제작)</div><div><b>136,575개</b>분석한 출시 후보</div></div>
+<div class="btns"><a class="btn main" href="https://github.com/pentagon-mbc-p3-2026/pentagon-project-03/blob/main/frontend/assets/pentagon-news-final.mp4">뉴스 영상</a><a class="btn" href="https://pentagon-project-03-526679508535.asia-northeast3.run.app/">사이트 열기</a><a class="btn" href="https://github.com/pentagon-mbc-p3-2026/pentagon-project-03">GitHub</a></div></div></div>
+<div class="btns"><a class="btn" href="https://journal-izm.github.io/projects/">팀 프로젝트 쇼케이스에서 자세히 보기 →</a></div>
+</section>
+
+<section id="video">
+<h2>AI 영상</h2>
+<p class="sub">스케이트보드·유도·양궁 장면을 AI로 만들고 하나의 영상으로 이었습니다. 등장하는 사람과 장면은 모두 AI로 만든 가상입니다.</p>
+<div class="grid">
+<div class="card"><a class="vid" href="https://www.youtube.com/watch?v=PcF4yLU1JRI" style="background-image:url(img/jw_v_asian.jpg)" aria-label="영상 보기"></a>
+<div class="body"><div class="tag">AI 영상 · 32초</div><h3>스포츠 모션 영상</h3><p>여러 종목 장면을 AI로 생성해 하나로 편집 (2026.09)</p></div></div>
+<div class="card"><a class="vid" href="https://www.youtube.com/watch?v=qcO9cTua0w4" style="background-image:url(img/jw_v_foot.jpg)" aria-label="영상 보기"></a>
+<div class="body"><div class="tag">AI 영상 · 8초</div><h3>축구 경기 장면</h3><p>AI로 만든 짧은 경기 장면 (2026.09)</p></div></div>
+</div>
+<div class="film"><div><img src="img/jw_f1.jpg" alt="글자로 시작하는 첫 장면"><p>글자로 여는 시작</p></div><div><img src="img/jw_f2.jpg" alt="스케이트보드 장면"><p>스케이트보드</p></div><div><img src="img/jw_f3.jpg" alt="유도 장면"><p>유도</p></div><div><img src="img/jw_f4.jpg" alt="양궁 장면"><p>양궁</p></div></div>
+</section>
+
+<section id="more">
+<h2>다른 작업</h2>
+<p class="sub">수업에서 배운 웹·모델 학습을 개인 주제로 연습했습니다.</p>
+<div class="grid">
+<div class="card"><div class="shot top" style="background-image:url(img/jw_o_traffic.jpg)"></div>
+<div class="body"><div class="tag">웹서비스</div><h3>서울 도로교통 브리핑</h3><p>출발지와 목적지를 넣으면 자동차 경로의 정체 구간을 보여 줍니다. AI가 쓴 교통 기사는 관리자가 확인한 뒤 공개합니다.</p>
+<div class="btns"><a class="btn" href="https://traffic-app-domain.vercel.app">사이트</a><a class="btn" href="https://github.com/gamzpot96-cell/traffic_app_domain">GitHub</a></div></div></div>
+<div class="card"><div class="shot" style="background-image:url(img/jw_o_loss.jpg);background-size:contain;background-color:#fff"></div>
+<div class="body"><div class="tag">파인튜닝</div><h3>교통 뉴스 첫 문장 쓰는 AI</h3><p>교통 보도자료 108건을 모아 102쌍의 학습 데이터로 정리하고, 기사 첫 문장을 쓰도록 작은 언어 모델을 학습시켰습니다.</p>
+<div class="btns"><a class="btn" href="https://github.com/gamzpot96-cell/trafficnews">GitHub</a></div></div></div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap"><a href="index.html">← 훈련생 포트폴리오 목록</a> · [MBC 미디어 캠퍼스] AI 기반 데이터 저널리스트 양성 과정</div></footer>
+</body></html>
